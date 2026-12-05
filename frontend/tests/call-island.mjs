@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {formatCallDuration} from '../src/lib/call-island.ts';
+assert.equal(formatCallDuration(0),'00:00');
+assert.equal(formatCallDuration(3),'00:03');
+assert.equal(formatCallDuration(61),'01:01');
+assert.equal(formatCallDuration(3599),'59:59');
+assert.equal(formatCallDuration(3600),'01:00:00');
+assert.equal(formatCallDuration(3661),'01:01:01');
+assert.equal(formatCallDuration(-4),'00:00');
+assert.equal(formatCallDuration(Infinity),'00:00');
+assert.equal(formatCallDuration(3.8),'00:03');
+console.log('PASS 9 call-island duration assertions.');

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="shackle"><path d="M7.5 10.5V7.25a4.5 4.5 0 0 1 9 0v3.25"/></g>
+  <g data-part="body"><rect x="4.75" y="10.5" width="14.5" height="10.25" rx="2"/></g>
+  <g data-part="keyhole"><circle cx="12" cy="14.75" r="1" fill="currentColor" stroke="none"/><path d="M12 15.75v1.75"/></g>
+</svg>

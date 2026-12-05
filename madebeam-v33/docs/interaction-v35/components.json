@@ -1,0 +1,28 @@
+{
+ "meta":{"version":"3.5","reference":"reference-spec.md","status":"gallery-review"},
+ "componentOrder":["buttons","tabs","selection","dropdowns","records","dates","scheduling","search","filters","views","menus","tooltips","forms","confirmations","drawers","bulk","kanban","composers","disclosures"],
+ "components":{
+  "buttons":{"variants":["primary","secondary","ghost","icon","destructive"],"tokens":["compactControl","control","icon"],"commit":"host click handler"},
+  "tabs":{"roles":["tablist","tab","tabpanel"],"keys":["Left","Right","Home","End"],"disabled":"skip"},
+  "selection":{"variants":["checkbox","mixed","switch"],"native":true},
+  "dropdowns":{"primitive":"openMenu","keys":["Up","Down","Home","End","Enter","Tab","Escape","typeahead"]},
+  "records":{"primitive":"openPicker","source":"async(query,{signal}) => records[]","recordFields":["id","label","description","disabled?"],"staleResults":"discard"},
+  "dates":{"primitive":"openDatePicker","value":"YYYY-MM-DD","keys":["arrows","Home","End","PageUp","PageDown","Enter","Escape"],"clear":"host-configurable"},
+  "scheduling":{"provenance":"Adopted","primitive":"openTimePicker","timeValue":"HH:mm","suggestions":"15-minute intervals; any exact minute can be typed","entry":"12-hour AM/PM or 24-hour","commit":"Enter or click","dismiss":["Escape","Tab"],"value":{"instant":"ISO UTC","zone":"IANA"},"dstGap":"reject","dstOverlap":"require explicit occurrence"},
+  "search":{"role":"combobox/listbox","shortcut":"Ctrl/Cmd K","source":"host supplied"},
+  "filters":{"primitive":"openMenu","composition":"attribute submenu + selected value + clear"},
+  "views":{"composition":"visibility checkboxes + required column + order controls"},
+  "menus":{"primitive":"openMenu","contextKeys":["Shift F10","ContextMenu"],"nestedKeys":["Right","Left","Escape"]},
+  "tooltips":{"primitive":"bindTooltips","provenance":"Adopted dimensions/delay","focusTransfer":false},
+  "forms":{"primitive":"OverlayManager dialog","validation":"host callback, visible inline error","save":"explicit"},
+  "confirmations":{"primitive":"OverlayManager confirmation","role":"alertdialog","initialFocus":"Cancel","provenance":"Adopted"},
+  "drawers":{"primitive":"OverlayManager drawer","provenance":"Adopted narrow variant","scroll":"body only, fixed header/footer"},
+  "bulk":{"selection":"exact IDs","all":"native mixed checkbox","actions":"host callbacks"},
+  "kanban":{"surface":"reference card geometry","move":"pointer and menu use same callback","productionCommit":"existing authoritative server handler"},
+  "composers":{"provenance":"Adopted inline plain-text variant","save":"explicit","attachments":"existing type/size contract; gallery metadata only","richText":false},
+  "disclosures":{"element":"details/summary","commit":"none"}
+ },
+ "states":["default","hover","pressed","selected when applicable","focus-visible","disabled","loading when asynchronous","empty when result-based","error when validating/loading"],
+ "usageRules":["Scope all primitives under .mb35","Use shared manager for overlays","Escape dismisses only the top layer","Host owns persistence","Preserve existing data and acquisition behavior"],
+ "banned":["fake success before server confirmation in production","API clients inside shared primitives","duplicate legacy and new handlers","rich note migration"]
+}

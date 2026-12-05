@@ -1,0 +1,14 @@
+{
+ "meta":{"version":"3.5","status":"gallery-review"},
+ "globalRules":["Preserve Madebeam typography/accents","Keep component layer opt-in","Use native JavaScript and local SVG","Distinguish observed from adopted","Stop at completed gallery for visual review"],
+ "pageComposition":{"gallery":"19 families grouped by behavior","production":"retain existing screens and record structure"},
+ "sections":{"gallery":{"doThis":["fictional examples","inert state laboratories","live keyboard/pointer examples","source provenance"],"doNotDo":["load CRM bootstrap","call APIs","persist samples"]}},
+ "components":{"all":{"requiredTokens":"tokens.json","allowedVariants":"components.json","compositionRules":["shared overlay stack","host-owned commit callbacks"],"stateRules":["disabled cannot commit","error cannot report success","return focus after close"],"forbiddenSubstitutions":["raw native select replacing the reviewed picker","new independent overlay manager"],"driftChecks":["geometry","keyboard","clipping","semantic labels"]}},
+ "contentAdaptation":{"records":"actual host data in later integration; fictional data only in gallery","longLabels":"truncate in compact controls, wrap in menus and dialogs"},
+ "assetPolicy":{"icons":"local official Iconoir SVG at stroke 2; preserved company-picker and board glyphs; retain MIT notice","font":"existing private ABC Diatype installation","AttioAssets":"do not copy"},
+ "emptyStatePolicy":{"records":"no matching records","errors":"visible failure and retry","missingIdentity":"never substitute another person"},
+ "motionGuidance":"motion.json",
+ "builderInstructions":["Read reference-spec.md first","Treat the reviewed gallery as acceptance reference","Integrate one family at a time","Preserve server validation and existing data shape","Run QA before marking complete"],
+ "driftChecks":["no global resets","no production activation before review","no second handler path","no changed UTC callback instant","no invented qualification/revenue events"],
+ "banned":["framework rebuild","rich-text migration","remote private asset dependency","invented reference measurements","silent failure"]
+}

@@ -1,0 +1,11 @@
+{
+ "meta":{"version":"3.5","provenance":"Adopted; reference button transition measured at 200ms"},
+ "tokens":{"controlMs":160,"tooltipDelayMs":350},
+ "pageLoad":"none",
+ "scroll":{"galleryAnchors":"smooth unless reduced motion","production":"preserve host behavior"},
+ "hover":{"properties":["background","color","box-shadow"],"ms":160},
+ "rails":{"kanban":"native horizontal scrolling"},
+ "sticky":{"galleryTopbar":true,"drawerHeaderFooter":true},
+ "reducedMotion":{"animation":"none","transition":"none","scrollBehavior":"auto"},
+ "absences":["no entrance animation","no parallax","no staggered cards","no animated decorative effects"]
+}

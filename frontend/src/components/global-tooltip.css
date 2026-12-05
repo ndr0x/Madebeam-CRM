@@ -1,0 +1,17 @@
+/* Madebeam app-wide icon tooltip. The fixed portal avoids clipping in tables,
+   rounded content shells, popovers, modals, and the narrow navigation rail. */
+.mb-global-tooltip{
+ position:fixed;z-index:10000;pointer-events:none;
+ box-sizing:border-box;
+ width:max-content;max-width:min(290px,calc(100vw - 16px));
+ padding:7px 12px;border-radius:999px;
+ color:#fff;background:#1c1c1c;
+ font:400 12px/1.35 var(--font-sans);
+ text-align:center;overflow-wrap:anywhere;
+ box-shadow:0 5px 16px rgba(0,0,0,.15);
+ animation:mb-global-tooltip-enter 130ms ease-out both;
+}
+@keyframes mb-global-tooltip-enter{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.mb-global-tooltip{animation:none}}
+/* Retain the specimen's wrapper behavior, but use the same black-pill vocabulary. */
+.mb-tooltip-bubble{border-radius:999px!important;background:#1c1c1c!important;font:400 12px/1.35 var(--font-sans)!important;padding:7px 12px!important;box-shadow:0 5px 16px rgba(0,0,0,.15)}

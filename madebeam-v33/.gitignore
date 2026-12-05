@@ -1,0 +1,20 @@
+.env
+.env.*.local
+node_modules/
+data/
+!data/.gitkeep
+public/assets/telnyx-sdk.js
+*.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+qa/
+*.pre-v34-*
+
+# Never put user credentials in a source archive or Git repository
+*Credentials.env
+credentials.env
+
+# Local font licenses: do not redistribute within source ZIPs
+public/assets/*.woff
+public/assets/*.woff2

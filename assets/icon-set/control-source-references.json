@@ -1,0 +1,192 @@
+{
+  "9454f3af85f8": {
+    "id": "9454f3af85f8",
+    "name": "Teams",
+    "kind": "Interface",
+    "viewBox": "0 0 16 16",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M12.5 13.5V15H3.5V13.5H12.5ZM13.5 12.5V3.5C13.5 2.94771 13.0523 2.5 12.5 2.5H3.5C2.94771 2.5 2.5 2.94772 2.5 3.5V12.5C2.5 13.0523 2.94772 13.5 3.5 13.5V15L3.24414 14.9873C2.06772 14.8677 1.13227 13.9323 1.0127 12.7559L1 12.5V3.5C1 2.20566 1.98361 1.14082 3.24414 1.0127L3.5 1H12.5L12.7559 1.0127C14.0164 1.14082 15 2.20566 15 3.5V12.5L14.9873 12.7559C14.8677 13.9323 13.9323 14.8677 12.7559 14.9873L12.5 15V13.5C13.0523 13.5 13.5 13.0523 13.5 12.5Z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M10 6C10 7.10457 9.10457 8 8 8C6.89543 8 6 7.10457 6 6C6 4.89543 6.89543 4 8 4C9.10457 4 10 4.89543 10 6Z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M11.405 12H4.59566C4.18761 12 3.88127 11.6641 4.0449 11.307C4.40693 10.5169 5.38905 9.33333 8.02449 9.33333C10.673 9.33333 11.6222 10.5286 11.9603 11.3187C12.1123 11.6738 11.8066 12 11.405 12Z\"></path></svg>",
+    "surfaces": [
+      "Agent + global sidebar",
+      "Workspace menu",
+      "Settings / Preferences navigation",
+      "Issues / list",
+      "Issues / display popover",
+      "Issues / filter menu",
+      "Issue / detail",
+      "Issue / actions menu",
+      "Issue / status menu",
+      "Issue / priority menu",
+      "Projects / empty state",
+      "Projects / creation dialog",
+      "Projects / date picker",
+      "Views / workspace",
+      "Members / directory",
+      "Teams / directory",
+      "Team / overview",
+      "Documents / team",
+      "Inbox",
+      "Inbox / actions",
+      "My issues",
+      "Drafts",
+      "Global search",
+      "Settings / team overview",
+      "Settings / account/profile",
+      "Settings / account/notifications",
+      "Settings / account/code-and-reviews",
+      "Settings / account/security",
+      "Settings / account/connections",
+      "Settings / account/agents",
+      "Settings / account/agents verified",
+      "Settings / issue-labels",
+      "Settings / issue-templates",
+      "Settings / sla",
+      "Settings / project-labels",
+      "Settings / project-templates",
+      "Settings / project-statuses",
+      "Settings / project-updates",
+      "Settings / ai",
+      "Settings / loops",
+      "Settings / initiatives",
+      "Settings / documents",
+      "Settings / customer-requests",
+      "Settings / releases",
+      "Settings / pulse",
+      "Settings / asks",
+      "Settings / emojis",
+      "Settings / integrations",
+      "Settings / workspace",
+      "Settings / teams",
+      "Settings / members",
+      "Settings / security",
+      "Settings / api",
+      "Settings / applications",
+      "Settings / billing",
+      "Settings / usage",
+      "Settings / import-export",
+      "Settings / teams/MAD/general",
+      "Settings / teams/MAD/members",
+      "Settings / teams/MAD/notifications",
+      "Settings / teams/MAD/issue-labels",
+      "Settings / teams/MAD/templates",
+      "Settings / teams/MAD/recurring-issues",
+      "Settings / teams/MAD/statuses",
+      "Settings / teams/MAD/workflow",
+      "Settings / teams/MAD/triage",
+      "Settings / teams/MAD/cycles",
+      "Settings / teams/MAD/agents",
+      "Settings / teams/MAD/agent-skills",
+      "Settings / teams/MAD/agent-connectors",
+      "Settings / teams/MAD/ai/updates",
+      "Settings / teams/MAD/ai/summaries"
+    ],
+    "aliases": [
+      "Teams",
+      "MAD"
+    ]
+  },
+  "ce423c823985": {
+    "id": "ce423c823985",
+    "name": "Status",
+    "kind": "Interface",
+    "viewBox": "0 0 14 14",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 14 14\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M13.9408 7.91426L11.9576 7.65557C11.9855 7.4419 12 7.22314 12 7C12 6.77686 11.9855 6.5581 11.9576 6.34443L13.9408 6.08573C13.9799 6.38496 14 6.69013 14 7C14 7.30987 13.9799 7.61504 13.9408 7.91426ZM13.4688 4.32049C13.2328 3.7514 12.9239 3.22019 12.5538 2.73851L10.968 3.95716C11.2328 4.30185 11.4533 4.68119 11.6214 5.08659L13.4688 4.32049ZM11.2615 1.4462L10.0428 3.03204C9.69815 2.76716 9.31881 2.54673 8.91341 2.37862L9.67951 0.531163C10.2486 0.767153 10.7798 1.07605 11.2615 1.4462ZM7.91426 0.0591659L7.65557 2.04237C7.4419 2.01449 7.22314 2 7 2C6.77686 2 6.5581 2.01449 6.34443 2.04237L6.08574 0.059166C6.38496 0.0201343 6.69013 0 7 0C7.30987 0 7.61504 0.0201343 7.91426 0.0591659ZM4.32049 0.531164L5.08659 2.37862C4.68119 2.54673 4.30185 2.76716 3.95716 3.03204L2.73851 1.4462C3.22019 1.07605 3.7514 0.767153 4.32049 0.531164ZM1.4462 2.73851L3.03204 3.95716C2.76716 4.30185 2.54673 4.68119 2.37862 5.08659L0.531164 4.32049C0.767153 3.7514 1.07605 3.22019 1.4462 2.73851ZM0.0591659 6.08574C0.0201343 6.38496 0 6.69013 0 7C0 7.30987 0.0201343 7.61504 0.059166 7.91426L2.04237 7.65557C2.01449 7.4419 2 7.22314 2 7C2 6.77686 2.01449 6.5581 2.04237 6.34443L0.0591659 6.08574ZM0.531164 9.67951L2.37862 8.91341C2.54673 9.31881 2.76716 9.69815 3.03204 10.0428L1.4462 11.2615C1.07605 10.7798 0.767153 10.2486 0.531164 9.67951ZM2.73851 12.5538L3.95716 10.968C4.30185 11.2328 4.68119 11.4533 5.08659 11.6214L4.32049 13.4688C3.7514 13.2328 3.22019 12.9239 2.73851 12.5538ZM6.08574 13.9408L6.34443 11.9576C6.5581 11.9855 6.77686 12 7 12C7.22314 12 7.4419 11.9855 7.65557 11.9576L7.91427 13.9408C7.61504 13.9799 7.30987 14 7 14C6.69013 14 6.38496 13.9799 6.08574 13.9408ZM9.67951 13.4688L8.91341 11.6214C9.31881 11.4533 9.69815 11.2328 10.0428 10.968L11.2615 12.5538C10.7798 12.9239 10.2486 13.2328 9.67951 13.4688ZM12.5538 11.2615L10.968 10.0428C11.2328 9.69815 11.4533 9.31881 11.6214 8.91341L13.4688 9.67951C13.2328 10.2486 12.924 10.7798 12.5538 11.2615Z\" stroke=\"none\"></path></svg>",
+    "surfaces": [
+      "Issues / filter menu",
+      "Issue / status menu"
+    ],
+    "aliases": [
+      "Status"
+    ]
+  },
+  "3888450b30b9": {
+    "id": "3888450b30b9",
+    "name": "IssueStatusBacklog",
+    "kind": "Status",
+    "viewBox": "0 0 16 16",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"m14.94 8.914-1.982-.258a5 5 0 0 0 0-1.312l1.983-.258a7 7 0 0 1 0 1.828M14.47 5.32a7 7 0 0 0-.915-1.581l-1.586 1.218q.4.52.653 1.13zm-2.207-2.874-1.22 1.586a5 5 0 0 0-1.129-.653l.767-1.848c.569.236 1.1.545 1.582.915M8.914 1.06l-.258 1.983a5 5 0 0 0-1.312 0L7.086 1.06a7 7 0 0 1 1.828 0m-3.594.472.767 1.848a5 5 0 0 0-1.13.653L3.74 2.446a7 7 0 0 1 1.581-.915M2.446 3.74l1.586 1.218a5 5 0 0 0-.653 1.13L1.53 5.32a7 7 0 0 1 .915-1.581M1.06 7.086a7 7 0 0 0 0 1.828l1.983-.258a5 5 0 0 1 0-1.312zm.472 3.594 1.848-.767q.254.61.653 1.13l-1.586 1.219a7 7 0 0 1-.915-1.582m2.208 2.874 1.218-1.586q.52.4 1.13.653L5.32 14.47a7 7 0 0 1-1.581-.915m3.347 1.387.258-1.983a5 5 0 0 0 1.312 0l.258 1.983a7 7 0 0 1-1.828 0m3.594-.472-.767-1.848a5 5 0 0 0 1.13-.653l1.219 1.586a7 7 0 0 1-1.582.915m2.874-2.207-1.586-1.22c.265-.344.485-.723.653-1.129l1.848.767a7 7 0 0 1-.915 1.582\" clip-rule=\"evenodd\"></path></svg>",
+    "surfaces": [
+      "Built-in symbol picker / referenced SVG sprite"
+    ],
+    "aliases": [
+      "IssueStatusBacklog"
+    ]
+  },
+  "bf79898b8119": {
+    "id": "bf79898b8119",
+    "name": "IssueStatusTodo",
+    "kind": "Status",
+    "viewBox": "0 0 16 16",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M8 13.5a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14\" clip-rule=\"evenodd\"></path></svg>",
+    "surfaces": [
+      "Built-in symbol picker / referenced SVG sprite"
+    ],
+    "aliases": [
+      "IssueStatusTodo"
+    ]
+  },
+  "c4ebaf133383": {
+    "id": "c4ebaf133383",
+    "name": "IssueStatusStarted",
+    "kind": "Status",
+    "viewBox": "0 0 16 16",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M8 1a7 7 0 1 1 0 14A7 7 0 0 1 8 1m0 1.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11M8 4a4 4 0 0 1 0 8z\"></path></svg>",
+    "surfaces": [
+      "Built-in symbol picker / referenced SVG sprite"
+    ],
+    "aliases": [
+      "IssueStatusStarted"
+    ]
+  },
+  "d72375090e30": {
+    "id": "d72375090e30",
+    "name": "IssueStatusReview",
+    "kind": "Status",
+    "viewBox": "0 0 16 16",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M8 4a4 4 0 1 1-3.993 4.213H8z\"></path><path fill-rule=\"evenodd\" d=\"M8 1a7 7 0 1 1 0 14A7 7 0 0 1 8 1m0 1.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11\" clip-rule=\"evenodd\"></path></svg>",
+    "surfaces": [
+      "Built-in symbol picker / referenced SVG sprite"
+    ],
+    "aliases": [
+      "IssueStatusReview"
+    ]
+  },
+  "ed0723cc9abc": {
+    "id": "ed0723cc9abc",
+    "name": "Paint",
+    "kind": "Picker",
+    "viewBox": "0 0 16 16",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M2 2a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1zm3.5 8.5A.5.5 0 0 1 6 10h1a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-.5.5H6a.5.5 0 0 1-.5-.5z\"></path><path d=\"M13 4V2.586A1.5 1.5 0 0 1 14 4v2.569a1.5 1.5 0 0 1-1.393 1.496l-5.143.367a.5.5 0 0 0-.464.5V9H6v-.069a1.5 1.5 0 0 1 1.393-1.496l5.143-.367a.5.5 0 0 0 .464-.5z\"></path></svg>",
+    "surfaces": [
+      "Built-in symbol picker / referenced SVG sprite"
+    ],
+    "aliases": [
+      "Paint"
+    ]
+  },
+  "08e6c8e6703b": {
+    "id": "08e6c8e6703b",
+    "name": "Assignee",
+    "kind": "Interface",
+    "viewBox": "0 0 16 16",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M12.2616 10.1807C12.5759 9.91122 13.0496 9.94763 13.3192 10.2617L14.8192 12.0117C15.0599 12.2926 15.0599 12.7074 14.8192 12.9883L13.3192 14.7383C13.0496 15.0523 12.5759 15.0888 12.2616 14.8193C11.9476 14.5498 11.9114 14.0761 12.1805 13.7617L12.619 13.25H9.81821C9.31854 13.2504 8.86663 13.5485 8.66978 14.0078L8.43931 14.5459C8.27587 14.926 7.83438 15.1024 7.45396 14.9395C7.0739 14.7761 6.89769 14.3345 7.0604 13.9541L7.29087 13.417C7.72409 12.4061 8.7185 11.7504 9.81821 11.75H12.619L12.1805 11.2383C11.9114 10.924 11.9476 10.4502 12.2616 10.1807Z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M8.57603 8C9.16635 8.00005 9.73859 8.10941 10.2684 8.31152C10.6549 8.45932 10.8493 8.89258 10.702 9.2793C10.5544 9.6662 10.1202 9.86031 9.73325 9.71289C9.37143 9.57489 8.98057 9.50005 8.57603 9.5H7.42563C6.0104 9.50003 4.75811 10.4161 4.32896 11.7646L3.46567 14.4775C3.34008 14.8721 2.91789 15.0902 2.52329 14.9648C2.12863 14.8392 1.9104 14.4171 2.03599 14.0225L2.89927 11.3096C3.52653 9.3386 5.35724 8.00003 7.42563 8H8.57603Z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M7.99985 1C9.51864 1 10.7499 2.23122 10.7499 3.75C10.7499 5.26878 9.51864 6.5 7.99985 6.5C6.4812 6.49985 5.24985 5.26869 5.24985 3.75C5.24985 2.23131 6.4812 1.00015 7.99985 1Z\"></path></svg>",
+    "surfaces": [
+      "Issues / filter menu"
+    ],
+    "aliases": [
+      "Assignee"
+    ]
+  },
+  "37606196a82e": {
+    "id": "37606196a82e",
+    "name": "Checklist",
+    "kind": "Picker",
+    "viewBox": "0 0 16 16",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M6.785 1.3a.75.75 0 0 1-.01 1.061L4.374 4.72a1.25 1.25 0 0 1-1.747.005l-1.4-1.36a.75.75 0 0 1 1.046-1.076l1.224 1.19L5.725 1.29a.75.75 0 0 1 1.06.01M9 2.826a.75.75 0 0 1 .75-.75h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1-.75-.75M6.785 6.3a.75.75 0 0 1-.01 1.061L4.374 9.72a1.25 1.25 0 0 1-1.747.005l-1.4-1.36a.75.75 0 0 1 1.046-1.076l1.224 1.19L5.725 6.29a.75.75 0 0 1 1.06.01M9 7.826a.75.75 0 0 1 .75-.75h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1-.75-.75m-2.225 4.535a.75.75 0 1 0-1.05-1.07l-2.228 2.187-1.224-1.19a.75.75 0 0 0-1.046 1.076l1.4 1.36a1.25 1.25 0 0 0 1.747-.005zm2.975-.285a.75.75 0 0 0 0 1.5h4.5a.75.75 0 0 0 0-1.5z\"></path></svg>",
+    "surfaces": [
+      "Built-in symbol picker / referenced SVG sprite"
+    ],
+    "aliases": [
+      "Checklist"
+    ]
+  }
+}

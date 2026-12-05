@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const app=readFileSync(new URL('../src/App.tsx',import.meta.url),'utf8');
+const dialog=readFileSync(new URL('../src/components/CallWrapUpDialog.tsx',import.meta.url),'utf8');
+const opp=readFileSync(new URL('../src/screens/Opportunities.tsx',import.meta.url),'utf8');
+const css=readFileSync(new URL('../src/screens/sales-workflow.css',import.meta.url),'utf8');
+const docs=readFileSync(new URL('../BACKEND-HANDOFF-v0.11.md',import.meta.url),'utf8');
+for(const code of ['createCallWrapUp(', 'onWrapUp({contactId:selected.id', 'setTasks(ts=>[result.task!', 'onToggleTask={toggleTask}', 'openOpportunity(o.id)', 'matched.accounts.map', 'matched.deals.map', 'matched.actions.map', 'mb-focus-row', 'CallWrapUpDialog open={phase'])assert.ok(app.includes(code),`Missing ${code}`);
+for(const code of ['Opportunity details','getSalesSnapshot(opportunities)', 'onAddTask({id:', 'onToggleTask(t.id)', 'onAddActivity({id:', 'mb-deal-detail-link','mb-deal-table-link'])assert.ok(opp.includes(code),`Missing ${code}`);
+assert.ok(css.includes('.mb-focus-grid'));assert.ok(css.includes('.mb-wrap-followup'));assert.ok(dialog.includes('mb-wrap-followup'));assert.ok(dialog.includes('Modal open={open}'));assert.ok(dialog.includes('NEXT_CALL_INTERVALS.map')); assert.ok(docs.includes('POST /calls/wrap-up'));
+console.log('PASS cross-screen sales UX wiring and backend boundary documentation.');

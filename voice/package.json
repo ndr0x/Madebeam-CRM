@@ -1,0 +1,9 @@
+{
+  "name":"beam-twilio-gateway",
+  "version":"0.1.0",
+  "private":true,
+  "type":"commonjs",
+  "scripts":{"deploy":"twilio-run deploy --production","start":"twilio-run start"},
+  "dependencies":{"twilio":"6.2.0","libphonenumber-js":"1.13.15","@twilio/runtime-handler":"2.1.0"},
+  "devDependencies":{"twilio-run":"5.0.1"}
+}

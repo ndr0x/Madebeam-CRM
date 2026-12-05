@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {addIdsToList,removeIdsFromList,uniqueContactIds,sanitizeLists,validListName} from '../src/lib/record-lists.ts';
+import {opportunityHref,parseOpportunityHref} from '../src/lib/opportunity-routes.ts';
+
+const lists=[{id:'l1',name:'Priority accounts',contactIds:['c1','c2'],createdAt:'2026-11-18T12:00:00Z'}];
+assert.deepEqual(uniqueContactIds(['c1','c1','c2','','c2']),['c1','c2']);
+assert.deepEqual(addIdsToList(lists,'l1',['c2','c3'])[0].contactIds,['c1','c2','c3']);
+assert.deepEqual(lists[0].contactIds,['c1','c2'],'Pure operations must not mutate caller-owned state');
+assert.deepEqual(removeIdsFromList(lists,'l1',['c1'])[0].contactIds,['c2']);
+assert.equal(addIdsToList(lists,'other',['c3'])[0].contactIds.length,2);
+assert.equal(validListName(' priority accounts ',lists),false);
+assert.equal(validListName('New list',lists),true);
+assert.equal(validListName('   ',lists),false);
+assert.equal(validListName('Priority accounts',lists,'l1'),true);
+assert.deepEqual(sanitizeLists([...lists,{id:'new',name:'Next',createdAt:'',contactIds:['c2','c2','removed']}],['c1','c2']).map(l=>l.contactIds),[['c1','c2'],['c2']]);
+for(const id of ['o1','Pilot with spaces','a/b?=c'])assert.equal(parseOpportunityHref(opportunityHref(id)),id);
+assert.equal(parseOpportunityHref('#/opportunities/'),null);
+assert.equal(parseOpportunityHref('#/opportunities/o1/extra'),null);
+assert.equal(parseOpportunityHref('#/contacts/c1'),null);
+assert.equal(parseOpportunityHref('#/opportunities/%'),null);
+
+const app=readFileSync(new URL('../src/App.tsx',import.meta.url),'utf8');
+const opp=readFileSync(new URL('../src/screens/Opportunities.tsx',import.meta.url),'utf8');
+const record=readFileSync(new URL('../src/screens/RecordDetail.tsx',import.meta.url),'utf8');
+const detail=readFileSync(new URL('../src/screens/OpportunityRecord.tsx',import.meta.url),'utf8');
+const css=readFileSync(new URL('../src/screens/opportunity-record.css',import.meta.url),'utf8');
+const listDialog=readFileSync(new URL('../src/components/RecordListDialog.tsx',import.meta.url),'utf8');
+for(const snippet of ['parseOpportunityHref(window.location.hash)',"page==='opportunity-detail'",'opportunityHref(id)', 'onOpenOpportunity={openOpportunity}', 'onCreateList={onCreateList}', 'onAddToList={onAddToList}','onRemoveFromList={onRemoveFromList}', 'setRecordLists'])assert.ok(app.includes(snippet),`App missing ${snippet}`);
+for(const snippet of ['onClick={()=>onOpenOpportunity(opportunity.id)}','onClick={()=>onOpenOpportunity(o.id)}','onDragEnd','onOpenAccount(contact.company)', 'stageHistory:'])assert.ok(opp.includes(snippet),`Opportunity grid missing ${snippet}`);
+for(const snippet of ['<RecordListDialog','recordIds={listScope ?? ids}', 'record-people-selection','onOpenOpportunity(deal.id)'])assert.ok(record.includes(snippet),`Contact/account record missing ${snippet}`);
+for(const snippet of ['Stage tracker','Qualified requirements','Decision-maker identified','Next step recorded','Evidence captured','Current next step','Stage history and activity','Account','Actions','Book meeting','Mark closed lost',"'overview','activity','qualification','fields','meetings'",'onUpdate(o.id','role="tab"'])assert.ok(detail.includes(snippet),`Detail page missing ${snippet}`);
+assert.ok(css.includes('font-size:12px'));assert.ok(css.includes('#329EF1'));
+assert.ok(listDialog.includes('Create new list'));
+console.log('PASS opportunity route, record-list pure utilities, Kanban/Table navigation, detail-page and list-builder integration.');

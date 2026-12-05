@@ -1,0 +1,57 @@
+/* Madebeam v0.11: workflow-first Command Center and call wrap-up. */
+.mb-focus-intro{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:12px 2px 23px}
+.mb-focus-intro h2{font-size:21px;letter-spacing:-.035em;font-weight:400;color:#272727;margin:0}
+.mb-focus-stats{display:flex;align-items:center;gap:0;background:#fafafa;border:1px solid #ededed;border-radius:15px;flex-shrink:0;padding:9px 2px}
+.mb-focus-stats>div{display:flex;flex-direction:column;gap:2px;min-width:95px;padding:0 18px;border-right:1px solid #ededed}
+.mb-focus-stats>div:last-child{border-right:0}.mb-focus-stats strong{font-size:23px;line-height:1.3;font-weight:400;color:#252525}.mb-focus-stats span{font-size:11px;color:#888}
+.mb-focus-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,.9fr);gap:16px;margin-bottom:23px}
+.mb-focus-actions,.mb-focus-session{padding:19px 19px 17px;min-height:342px;display:flex;flex-direction:column}
+.mb-focus-card-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.mb-focus-card-heading h2{font-size:14px;color:#252525;font-weight:400;margin:0 0 5px}.mb-focus-card-heading p{font-size:12px;color:#969696;margin:0}
+.mb-focus-card-heading .ui-segmented{flex-shrink:0}
+.mb-focus-list{padding:14px 0 4px;flex:1}.mb-focus-row{display:flex;align-items:center;gap:12px;padding:12px 5px;border-bottom:1px solid #f2f2f2;min-width:0}.mb-focus-row:last-child{border:0}
+.mb-focus-row .task-checkbox{flex-shrink:0}.mb-focus-task-copy{display:flex;flex-direction:column;gap:4px;min-width:90px;flex:1}.mb-focus-task-copy strong{font-weight:400;font-size:13px;color:#292929;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mb-focus-task-copy span{font-size:11px;color:#999;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mb-focus-due{font-size:11px;color:#929292;white-space:nowrap}.mb-focus-due.overdue{color:#df6477}.mb-focus-open{border:1px solid #ededed;background:#fff;border-radius:999px;padding:5px 9px;display:flex;align-items:center;gap:3px;font-size:11px;white-space:nowrap;color:#329EF1}.mb-focus-open:hover{background:#f3faff}
+.mb-focus-card-footer{border-top:1px solid #f2f2f2;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}.mb-focus-card-footer>span{color:#aaa;font-size:11px}
+.mb-focus-empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#9c9c9c;text-align:center;padding:35px}.mb-focus-empty strong{color:#404040;font-weight:400;font-size:13px}.mb-session-number{font-size:37px;font-weight:400;letter-spacing:-.045em;color:#292929;margin-top:33px;display:flex;align-items:baseline;gap:9px}.mb-session-number span{font-size:12px;color:#999;letter-spacing:0}
+.mb-session-progress{display:flex;justify-content:space-between;font-size:11px;color:#a1a1a1;margin-top:8px}
+.mb-focus-session>.ui-button{width:100%;justify-content:center;margin-top:auto}
+.mb-session-disclaimer{display:flex;align-items:center;gap:6px;font-size:12px;color:#757575;margin:12px 0 0}
+.mb-analytics-lower{border-top:1px solid #f3f3f3;padding-top:20px}
+.mb-wrap-workspace{display:flex;flex-direction:column;gap:17px}.mb-wrap-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.mb-wrap-heading .call-outcome-heading{margin:0 0 4px;font-size:15px;font-weight:400}.mb-wrap-heading span{font-size:11px;color:#929292}
+.mb-wrap-followup{border:1px solid #eaeaea;border-radius:13px;background:#fcfcfc;padding:15px}.mb-wrap-followup-title{display:flex;align-items:center;justify-content:space-between;gap:16px}.mb-wrap-followup-title>div:first-child{display:grid;grid-template-columns:20px 1fr;gap:2px 8px;align-items:center}.mb-wrap-followup-title>div:first-child>svg{grid-row:1/3;color:#888}.mb-wrap-followup-title strong{font-size:13px;font-weight:400;color:#333}.mb-wrap-followup-title p{font-size:11px;color:#999;margin:0}.mb-wrap-followup-fields{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(185px,.8fr);gap:12px;margin-top:16px}.mb-wrap-followup-fields .ui-date-picker{width:100%}
+@media(max-width:1050px){.mb-focus-grid{grid-template-columns:1fr}.mb-focus-intro{align-items:flex-start}.mb-wrap-followup-fields{grid-template-columns:1fr}}
+@media(max-width:750px){.mb-focus-intro{flex-direction:column}.mb-focus-stats{width:100%}.mb-focus-stats>div{flex:1;min-width:0;padding:0 10px}.mb-focus-card-heading{flex-wrap:wrap}.mb-focus-row{flex-wrap:wrap}.mb-focus-due{margin-left:33px}}
+.command-palette>.palette-group+.palette-group{border-top:1px solid #f4f4f4;padding-top:11px}.mb-palette-empty{padding:22px;color:#999;font-size:12px;text-align:center}
+
+/* Call wrap-up reuses the CRM modal primitive and replaces the inline form. */
+.mb-wrap-modal{gap:19px;padding-bottom:15px}
+.mb-wrap-contact{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:15px;border-bottom:1px solid #f0f0f0}
+.mb-wrap-contact-name{display:flex;flex-direction:column;gap:2px;min-width:0}
+.mb-wrap-contact-name strong{font-size:14px;color:#252525;font-weight:500}
+.mb-wrap-contact-name span{font-size:12px;color:#979797}
+.mb-wrap-field-label{font-size:13px;color:#303030;margin-bottom:10px}
+.mb-wrap-section .outcome-grid{margin-bottom:0}
+.mb-wrap-followup{padding:15px 16px}
+.mb-wrap-followup-title>div:first-child{display:flex;align-items:center;gap:8px}
+.mb-wrap-followup-title>div:first-child>svg{color:#888}
+.mb-wrap-followup-content{display:flex;flex-direction:column;gap:17px;margin-top:17px}
+.mb-wrap-presets{padding:0;border:0;margin:0;min-width:0}
+.mb-wrap-presets legend{padding:0}
+.mb-wrap-presets-row{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.mb-wrap-preset{display:inline-flex;justify-content:center;align-items:center;gap:5px;padding:8px 11px;min-height:34px;border:1px solid #e4e4e4;border-radius:999px;background:#fff;color:#555;font-size:12px;line-height:1;white-space:nowrap;transition:background .16s,border-color .16s,color .16s}
+.mb-wrap-preset:hover{border-color:#bfbfbf;background:#f5f5f5;color:#222}
+.mb-wrap-preset.selected{background:#f0f0f0;border:0;padding:9px 12px;color:#2c2c2c}
+.mb-wrap-next-date{font-size:12px;color:#999}
+.mb-wrap-next-date strong{font-weight:500;color:#555}
+.mb-wrap-modal-actions{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.mb-wrap-pending{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:13px}
+.mb-wrap-pending span{font-size:12px;color:#888}
+@media(max-width:550px){.mb-wrap-modal-actions{flex-direction:column;align-items:stretch}.mb-wrap-modal-actions .ui-button{width:100%;justify-content:center}.mb-wrap-preset{padding:8px 10px}.mb-wrap-pending{flex-wrap:wrap}}
+
+.mb-wrap-no-callback{font-size:12px;color:#999}
+
+/* Qualification is independent from outcome: selected chips use the existing disposition treatment. */
+.mb-wrap-qualification{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mb-wrap-optional{color:#aaa;font-size:11px;margin-left:7px}
+.mb-wrap-qualification-note{font-size:11px;line-height:1.5;color:#999;margin:9px 0 0}

@@ -1,0 +1,38 @@
+{
+  "control-teams": {
+    "id": "9454f3af85f8",
+    "slot": "Event, task and deal contact selectors"
+  },
+  "control-status": {
+    "id": "ce423c823985",
+    "slot": "Call outcome filter and contact stages"
+  },
+  "control-stage-lead": {
+    "id": "3888450b30b9",
+    "slot": "Lead deal stage"
+  },
+  "control-stage-qualified": {
+    "id": "bf79898b8119",
+    "slot": "Qualified deal stage"
+  },
+  "control-stage-proposal": {
+    "id": "c4ebaf133383",
+    "slot": "Proposal deal stage"
+  },
+  "control-stage-negotiation": {
+    "id": "d72375090e30",
+    "slot": "Negotiation deal stage"
+  },
+  "control-paint": {
+    "id": "ed0723cc9abc",
+    "slot": "Event color selector"
+  },
+  "control-assignee": {
+    "id": "08e6c8e6703b",
+    "slot": "Contact owner"
+  },
+  "control-checklist": {
+    "id": "37606196a82e",
+    "slot": "Follow-up events, task type and sequence action"
+  }
+}

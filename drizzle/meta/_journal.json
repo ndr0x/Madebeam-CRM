@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1793011159300,
+      "tag": "0000_aspiring_spiral",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1793565921801,
+      "tag": "0030_madebeam_v33",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1793565921802,
+      "tag": "0031_madebeam_auth",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1793622326301,
+      "tag": "0032_madebeam_namespace_chunks",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1793790752248,
+      "tag": "0033_madebeam_mcp",
+      "breakpoints": true
+    }
+  ]
+}

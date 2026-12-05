@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="plane"><path d="M13.6635 18.5357 L19.5317 5.5852A0.7 0.7 0 0 0 18.6341 4.6463 L5.4201 9.932A0.6 0.6 0 0 0 5.4275 11.0491 L10.3286 12.9341A0.4 0.4 0 0 1 10.5617 13.1729 L12.4593 18.4861A0.65 0.65 0 0 0 13.6635 18.5357Z"/></g>
+  <g data-part="fold"><path d="m10.5 13 8.75-8"/></g>
+</svg>

@@ -1,0 +1,21 @@
+node_modules/
+.sites-local/
+*.tar.gz
+.env*
+!.env.example
+!.env.telnyx.example
+
+dist/
+public/
+.sites-runtime/
+.wrangler/
+.vinext/
+.next/
+.dev.vars*
+*.tsbuildinfo
+
+# Private local runtime configuration
+.env.*.local
+!/madebeam-v33/public/
+!/frontend/public/
+/frontend/public/fonts/*.woff2

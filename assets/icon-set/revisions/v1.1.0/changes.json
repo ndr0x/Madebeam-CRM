@@ -1,0 +1,39 @@
+{
+  "version": "1.1.0",
+  "changed": [
+    "task",
+    "external-link",
+    "grid",
+    "phone",
+    "parallel-dialer",
+    "call-queue",
+    "call-script",
+    "call-outgoing",
+    "call-ringing",
+    "call-connected",
+    "call-end",
+    "call-no-answer",
+    "call-busy",
+    "call-failed",
+    "call-canceled",
+    "call-not-interested",
+    "call-dnc",
+    "task-complete"
+  ],
+  "previous": {
+    "version": "1.0.0",
+    "date": "2026-10-25",
+    "canonical": 80,
+    "exact": 44,
+    "derived": 9,
+    "custom": 27
+  },
+  "current": {
+    "version": "1.1.0",
+    "date": "2026-10-25",
+    "canonical": 80,
+    "exact": 45,
+    "derived": 8,
+    "custom": 27
+  }
+}

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="top-plane"><path d="m3.5 9.5 8.5-4.25 8.5 4.25-8.5 4.25Z"/></g>
+  <g data-part="lower-plane"><path d="m3.5 14.5 8.5 4.25 8.5-4.25"/></g>
+</svg>

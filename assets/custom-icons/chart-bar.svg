@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="axes"><path d="M4.5 5v13a1.5 1.5 0 0 0 1.5 1.5h13.5"/></g>
+  <g data-part="bars"><path d="M8.5 16v-4.5M13 16V8M17.5 16V5"/></g>
+</svg>

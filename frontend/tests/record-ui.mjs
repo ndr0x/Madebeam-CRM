@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=path=>readFileSync(new URL(path, import.meta.url),'utf8');
+const app=read('../src/App.tsx');
+const detail=read('../src/screens/RecordDetail.tsx');
+const css=read('../src/screens/record-detail.css');
+const globalCss=read('../src/index.css');
+const demo=read('../src/data/demo.ts');
+for(const word of ['onOpenPerson={selectContact}','onOpenCompany={selectAccount}','onOpenRecord={openRecord}','onDial={openDialerContact}','onToggleTask','onAddTask={addTask}','onAddActivity={addActivity}','parseRecordHref','recordHref']) assert.ok(app.includes(word),`Missing ${word}`);
+for(const word of ['Highlights','Record details','Connection strength','Next interaction','Opportunities','Add to list','Compose e-mail','Edit attributes','New meeting','Log activity','record-people-list','record-task-list','record-deals','onOpenRecord(\'contact\'','onOpenRecord(\'account\'']) assert.ok(detail.includes(word),`Missing ${word}`);
+assert.equal((detail.match(/title: '/g)||[]).length>=9,true);
+assert.ok(css.includes('#329EF1'));
+assert.ok(globalCss.includes('a{color:#329EF1;text-decoration:none}'));
+assert.ok(demo.includes('buyerStage?: string'));
+assert.ok(detail.includes("status:'Needs review'"));
+assert.ok(detail.includes('localStorage.setItem(\'mb-favorites\''));
+console.log('PASS 29 record UI wiring, customization and safety assertions.');

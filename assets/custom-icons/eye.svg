@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="outline"><path d="M2.75 12q3.5-7 9.25-7t9.25 7q-3.5 7-9.25 7t-9.25-7Z"/></g>
+  <g data-part="iris"><circle cx="12" cy="12" r="3.25"/></g>
+</svg>

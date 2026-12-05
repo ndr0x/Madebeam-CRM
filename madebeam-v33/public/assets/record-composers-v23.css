@@ -1,0 +1,40 @@
+/* Madebeam V2.3 | Contact composer primitives */
+:root{--mb26-ink:#202229;--mb26-muted:#777b85;--mb26-border:#e7e8eb;--mb26-blue:#2469f6;--mb26-soft:#f3f3f3}
+.mb26-modal-veil{position:fixed;inset:0;z-index:7400;background:rgba(18,20,26,.29);display:grid;place-items:center;padding:18px;animation:mb26-in .16s ease}
+@keyframes mb26-in{from{opacity:0}to{opacity:1}}
+.mb26-modal{width:min(590px,100%);max-height:calc(100dvh - 40px);background:#fff;border:1px solid var(--mb26-border);border-radius:13px;box-shadow:0 20px 64px rgba(19,25,35,.16);display:flex;flex-direction:column;overflow:hidden}
+.mb26-modal-head{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;border-bottom:1px solid var(--mb26-border);flex-shrink:0}
+.mb26-modal-title{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}.mb26-modal-title .mb26-header-icon{width:30px;height:30px;border-radius:8px;background:#eaf1ff;color:#2469f6;display:grid;place-items:center}.mb26-header-icon svg{width:16px;height:16px}
+.mb26-close{border:0;background:#fff;width:30px;height:30px;border-radius:7px;display:grid;place-items:center;color:#737780}.mb26-close:hover{background:#f3f3f3}
+.mb26-modal-body{padding:22px 25px 24px;overflow:auto;min-height:0}.mb26-linked{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#666a74;margin:0 0 20px}.mb26-linked strong{padding:5px 9px;background:#f3f3f3;border-radius:6px;color:#303239;font-weight:500}
+.mb26-form-field{display:flex;flex-direction:column;gap:7px;min-width:0;margin-bottom:15px}.mb26-form-field label{font-size:14px;color:#626670;font-weight:500}.mb26-form-field input,.mb26-form-field textarea{border:1px solid var(--mb26-border);border-radius:8px;min-height:40px;padding:10px 12px;outline:0;color:var(--mb26-ink);font-size:14px;width:100%;background:#fff}.mb26-form-field textarea{min-height:118px;line-height:1.6;resize:vertical}.mb26-form-field input:focus,.mb26-form-field textarea:focus{border-color:#8cb5ff;box-shadow:0 0 0 2px #eef4ff}
+.mb26-field-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}.mb26-small-help{font-size:14px;color:#8b8e96;line-height:1.5;margin-top:2px}.mb26-statuses{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:17px}.mb26-choice{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border-radius:999px;border:1px solid transparent;background:#f3f3f3;color:#545962;font-size:14px;cursor:pointer}.mb26-choice[aria-pressed="true"]{background:#eaf1ff;color:#225bcb;border-color:#afc8ff;font-weight:600}.mb26-choice:hover{background:#e8ebf0}.mb26-status-marker{width:7px;height:7px;border-radius:50%;background:#9297a1}.mb26-choice[data-tone="green"] .mb26-status-marker{background:#12aa65}.mb26-choice[data-tone="amber"] .mb26-status-marker{background:#e2a029}.mb26-choice[data-tone="red"] .mb26-status-marker{background:#ec5260}.mb26-choice[data-tone="blue"] .mb26-status-marker{background:#3177f6}
+.mb26-modal-footer{padding:13px 22px;display:flex;align-items:center;gap:9px;justify-content:flex-end;border-top:1px solid var(--mb26-border);flex-shrink:0}.mb26-modal-footer small{font-size:14px;color:#8b8e95;margin-right:auto}.mb26-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--mb26-border);border-radius:7px;padding:9px 14px;font-size:14px;background:#fff;font-weight:500;min-height:36px}.mb26-btn:hover{background:#f3f3f3}.mb26-btn.primary{background:#2469f6;border-color:#2469f6;color:white}.mb26-btn.primary:hover{background:#165bdf}
+/* Native field remains authoritative for saving, but never opens browser pickers. */
+.mb26-original{position:absolute!important;opacity:0!important;width:1px!important;height:1px!important;pointer-events:none!important;clip-path:inset(50%)!important}
+.mb26-control{display:flex;align-items:center;gap:7px;justify-content:space-between;width:100%;min-height:42px;text-align:left;border:1px solid var(--mb26-border);border-radius:8px;background:#fff;padding:10px 12px;color:#353840;font-size:14px;white-space:nowrap;cursor:pointer}
+.mb26-control:hover{border-color:#c9d0da;background:#fafafa}.mb26-control[aria-expanded="true"]{border-color:#7ca6fa;box-shadow:0 0 0 2px #edf3ff}.mb26-control svg{width:16px;height:16px;color:#737a87;flex-shrink:0}
+.mb26-select-host{position:relative;display:flex;min-width:0;width:100%}
+.mb26-pop{position:fixed;z-index:9000;background:#fff;border:1px solid #e4e5e9;border-radius:11px;box-shadow:0 14px 40px rgba(14,18,29,.17);padding:10px;max-height:min(450px,75dvh);overflow:auto;color:#262930;font-size:14px}
+.mb26-pop-title{display:flex;align-items:center;justify-content:space-between;padding:2px 3px 12px;font-weight:600}.mb26-pop-nav{display:flex;gap:4px}
+.mb26-pop-nav button,.mb26-pop-icon{width:29px;height:29px;border:0;border-radius:7px;background:#fff;color:#5c6472;display:grid;place-items:center;cursor:pointer}.mb26-pop-nav button:hover,.mb26-pop-icon:hover{background:#f3f3f3}
+.mb26-pop-nav svg,.mb26-pop-icon svg{width:16px;height:16px}
+.mb26-date-week,.mb26-date-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.mb26-date-week span{text-align:center;font-size:14px;color:#8b8f98;padding:7px 0}
+.mb26-date-grid button{width:34px;height:34px;min-width:0;border:0;background:transparent;border-radius:7px;font-size:14px;color:#323640}.mb26-date-grid button:hover{background:#eef3ff}.mb26-date-grid button.outside{color:#b3b6bb}.mb26-date-grid button.selected{background:#2469f6;color:white;font-weight:600}.mb26-date-grid button.today:not(.selected){box-shadow:inset 0 0 0 1px #2469f6;color:#2469f6}
+.mb26-date-foot{border-top:1px solid #eff0f1;margin-top:9px;padding-top:8px;display:flex;justify-content:space-between;align-items:center}.mb26-date-foot button{border:0;background:transparent;color:#2469f6;font-size:14px;font-weight:500;padding:6px;cursor:pointer}
+.mb26-time-columns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-top:4px}.mb26-time-col{max-height:230px;min-width:0;overflow:auto;scrollbar-width:thin;display:flex;flex-direction:column;gap:3px}.mb26-time-col button{width:100%;border:0;border-radius:6px;padding:9px 6px;background:#fff;color:#545964;font-size:14px;white-space:nowrap}.mb26-time-col button:hover{background:#f3f3f3}.mb26-time-col button.selected{background:#eaf1ff;color:#2469f6;font-weight:600}
+.mb26-options{display:flex;flex-direction:column;gap:2px;max-height:290px;overflow:auto}.mb26-option{border:0;border-radius:7px;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px;text-align:left;font-size:14px}.mb26-option:hover,.mb26-option.selected{background:#f3f3f3}.mb26-option.selected{color:#1e63d6;font-weight:600}
+/* Compact and readable note card; no full-page blank editor. */
+.mb25-note-window{width:min(620px,100%)!important;height:auto!important;min-height:410px;max-height:calc(100dvh - 42px)}
+.mb25-note-body{padding:25px 28px!important;min-height:260px;display:flex;flex-direction:column;overflow:auto}
+.mb25-note-title{font-size:22px!important;letter-spacing:-.55px!important;margin:0 0 12px!important}
+.mb25-note-meta{margin-bottom:16px!important}.mb25-note-content{min-height:150px!important;max-height:45dvh;font-size:14px!important;line-height:1.65!important}
+.mb25-note-window .mb25-foot{padding:12px 19px}.mb25-note-template{color:#2469f6!important}
+/* Task calendar sits above its own context menu */
+#mb24MenuDate .mb26-control{min-height:34px;font-size:14px}
+@media(max-width:650px){.mb26-modal-veil{padding:9px}.mb26-modal-body{padding:18px}.mb26-field-row{grid-template-columns:1fr}.mb26-modal-footer small{display:none}.mb26-pop{max-width:calc(100vw - 18px)}.mb25-note-body{padding:20px!important}}
+
+.mb26-form-field[hidden]{display:none!important}
+.mb26-control:focus-visible,.mb26-option:focus-visible,.mb26-date-grid button:focus-visible,.mb26-time-col button:focus-visible{outline:2px solid #7ca6fa;outline-offset:1px}
+.mb26-pop button{cursor:pointer}
+.mb26-pop .mb26-date-grid button[aria-selected="true"]{background:#2469f6;color:#fff}

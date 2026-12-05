@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="box"><path d="M4.7788 8.092 L11.7288 4.1537A0.55 0.55 0 0 1 12.2712 4.1537 L19.2212 8.092A0.55 0.55 0 0 1 19.5 8.5705 L19.5 15.4295A0.55 0.55 0 0 1 19.2212 15.908 L12.2712 19.8463A0.55 0.55 0 0 1 11.7288 19.8463 L4.7788 15.908A0.55 0.55 0 0 1 4.5 15.4295 L4.5 8.5705A0.55 0.55 0 0 1 4.7788 8.092Z"/></g>
+  <g data-part="seams"><path d="m4.75 8.4 7.25 4.1 7.25-4.1M12 12.5v7.2m-3.75-13.5 7.5 4.25v3.25"/></g>
+</svg>

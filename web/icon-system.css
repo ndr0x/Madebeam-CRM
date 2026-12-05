@@ -1,0 +1,28 @@
+/* Production paint and geometry stay in the SVG registry. This file owns glyph sizes. */
+svg.icon{display:inline-block;vertical-align:-.125em;flex-shrink:0;overflow:visible;width:14px;height:14px}
+svg.icon[data-icon-origin=legacy]{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.apollo-group-links>.nav-item>.icon{display:inline-block}
+.page-head h1,.settings-page-heading h1{display:flex;align-items:center;gap:8px}
+.page-head h1>.icon,.settings-page-heading h1>.icon{width:14px;height:14px;color:var(--muted)}
+.sidebar .icon,.topbar .icon,.btn .icon,.icon-button .icon,.metric-icon .icon,.section-icon .icon,.preference-section-heading .icon,.custom-trigger>.icon,.contact-property-name>.icon,.contact-property-value>.icon,.contact-tabs .icon,.view-tab .icon,.calendar-filter>.icon,.calendar-side-label>.icon,.completed-filter>.icon,.cw-detail dt>.icon,.cw-detail-tabs .icon,.preferences-nav .icon{width:14px;height:14px;padding:0;margin:0}
+.preference-card h3>.icon,.contact-properties h3>.icon,.contact-blank h3>.icon,.cw-script h3>.icon,.cw-notes h3>.icon,.cw-activity h3>.icon,.cw-lines h3>.icon{width:14px;height:14px;margin-right:6px;vertical-align:-2px;color:var(--muted)}
+.preference-row h3>.icon{margin:0;vertical-align:baseline}
+.column-heading>.icon,.deal-card h3>.icon{width:14px;height:14px;margin-right:6px;color:var(--muted)}
+.status .icon,.chip .icon,.page-tag .icon,.call-result .icon,.calendar-event .icon,.event-type-pill .icon,.data-table .icon,.cw-line-status .icon,.cw-phase .icon,.dashboard-task>.overdue .icon{width:12px;height:12px;padding:0;margin:0}
+.data-table th .icon{color:var(--muted)}
+.data-table th>.icon{margin-right:6px}
+.column-label>.icon{margin:0}
+svg.icon[data-icon^=chevron],.custom-trigger>.icon:last-child{width:12px;height:12px}
+.copy-affordance{opacity:0;width:12px!important;height:12px!important;margin-left:6px!important;transition:opacity .12s;flex-shrink:0}
+.cell-copy:hover .copy-affordance,.cell-copy:focus-visible .copy-affordance{opacity:.65}
+.dashboard-task>.overdue{display:inline-flex;align-items:center;gap:4px}
+.call-result,.cw-line-status,.cw-phase,.cw-record-heading>span:first-child{display:inline-flex;align-items:center;gap:4px}
+.cw-outcomes>button{display:inline-flex;align-items:center;gap:4px}.cw-outcomes .outcome-selected{margin-left:3px}
+.data-stat-grid>div>.icon{width:14px;height:14px;display:block;margin-bottom:6px}
+.icon-production-link{display:inline-flex;align-items:center;gap:6px}
+.production-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin:16px 0}
+.production-sample{display:flex;align-items:center;flex-direction:column;gap:8px;border:1px solid var(--border);border-radius:8px;padding:16px 8px;color:var(--text);font-size:11px}
+.production-sample>.icon{width:20px;height:20px}.production-sample small{font-size:9px;color:var(--muted)}
+.topbar>button[data-action="toggle-sidebar"]>[data-icon="sidebar"]{transform:scaleX(-1)}
+@media(max-width:600px){.copy-affordance{display:none}.cw-outcomes>button{min-height:32px}}
+@media(prefers-reduced-motion:reduce){.copy-affordance{transition:none}}

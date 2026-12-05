@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="bin"><path d="m6.25 6.75.75 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l.75-12"/></g>
+  <g data-part="lid"><path d="M3.75 6.75h16.5M9 6.75v-2a1.25 1.25 0 0 1 1.25-1.25h3.5A1.25 1.25 0 0 1 15 4.75v2"/></g>
+  <g data-part="grooves"><path d="M10 10.5v6.25M14 10.5v6.25"/></g>
+</svg>

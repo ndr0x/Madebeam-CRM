@@ -1,0 +1,20 @@
+.deal-card{position:relative;cursor:grab;touch-action:pan-y;-webkit-user-drag:none}
+.deal-card img{pointer-events:none;-webkit-user-drag:none}
+.deal-card .deal-company{padding-right:22px}
+.deal-drag-handle{position:absolute;right:8px;top:8px;width:28px;height:28px;display:grid;place-items:center;border-radius:5px;color:var(--muted);background:transparent;cursor:grab;touch-action:none;opacity:0;transition:opacity 100ms ease,background-color 100ms ease}
+.deal-drag-handle .icon{width:14px;height:14px;transform:rotate(90deg)}
+.deal-card:hover .deal-drag-handle,.deal-card:focus-within .deal-drag-handle{opacity:1}
+.deal-drag-handle:hover{background:var(--surface-3);color:var(--text)}
+.deal-drag-source{display:none}
+.deal-drop-placeholder{border:1px dashed var(--border-strong);border-radius:9px;margin-bottom:10px;background:var(--selected);opacity:.7;flex-shrink:0}
+.board-column{border-radius:10px;transition:background-color 140ms ease}
+.board-column.deal-drop-target{background:color-mix(in srgb,var(--selected) 45%,transparent)}
+body.deal-dragging,body.deal-dragging *{cursor:grabbing!important;user-select:none!important}
+.deal-drag-preview{position:fixed!important;left:0;top:0;z-index:100;pointer-events:none!important;margin:0!important;box-sizing:border-box;box-shadow:var(--shadow-high);scale:1.025;rotate:-1deg;transform-origin:center center;will-change:translate,scale;overflow:hidden;contain:layout style}
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+.deal-drag-preview .deal-drag-handle{opacity:0}
+.deal-drag-preview.invalid-drop{opacity:.75}
+@media(hover:none),(pointer:coarse){.deal-drag-handle{opacity:1;width:44px;height:44px;right:4px;top:4px}.deal-card .deal-company{padding-right:36px}}
+@media(prefers-reduced-motion:reduce){.board-column,.deal-drag-handle{transition:none}.deal-drag-preview{scale:1;rotate:0deg}}
+[data-motion=reduced] .board-column,[data-motion=reduced] .deal-drag-handle{transition:none}
+[data-motion=reduced] .deal-drag-preview{scale:1;rotate:0deg}

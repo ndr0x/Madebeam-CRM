@@ -1,0 +1,41 @@
+/* Analytics workspace: native CRM surfaces and the existing chart vocabulary. */
+.mb-report-page{padding-bottom:75px}
+.mb-report-content{max-width:1720px;margin:0 auto}
+.mb-report-content>.view-header{margin-bottom:22px}
+.mb-report-content .view-header-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.mb-report-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.mb-report-tabs{display:flex;background:#f3f3f3;border-radius:999px;padding:4px;gap:3px}
+.mb-report-tabs button{border:0;border-radius:999px;background:transparent;color:#888;padding:8px 27px;min-width:100px;font-size:14px;line-height:20px;transition:background .16s,color .16s,box-shadow .16s}
+.mb-report-tabs button:hover:not(.active){color:#333}
+.mb-report-tabs button.active{background:#fff;color:#191919;box-shadow:0 1px 5px rgba(0,0,0,.07)}
+.mb-report-tabs button:focus-visible{outline:2px solid var(--mb-blue);outline-offset:2px}
+.mb-report-period-label{font-size:14px;color:#8b8b8b;font-variant-numeric:proportional-nums}
+.mb-report-hero .mb-chart-block{margin-top:24px}
+.mb-report-secondary-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,.85fr);gap:20px}
+.mb-report-secondary-panel{min-width:0}
+.mb-report-secondary-panel .mb-panel-head{margin-bottom:19px}
+.mb-report-secondary-panel .mb-outcome-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mb-report-secondary-panel .mb-outcome-tile{min-height:113px}
+.mb-report-pace{display:flex;flex-direction:column;gap:4px}
+.mb-report-pace-row+.mb-report-pace-row{margin-top:23px}
+.mb-report-pace-header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px;color:#555}
+.mb-report-pace-header strong{font-size:18px;color:#222;font-weight:400;font-variant-numeric:proportional-nums;white-space:nowrap}
+.mb-report-pace-header strong span{font-size:14px;color:#a0a0a0}
+.mb-report-track{width:100%;height:7px;background:#eeeeee;overflow:hidden;border-radius:999px;margin-top:12px}
+.mb-report-track>span{display:block;height:100%;border-radius:inherit;background:var(--mb-blue);transition:width .32s cubic-bezier(.2,.7,.35,1)}
+.mb-report-pace-caption{font-size:14px;color:#9b9b9b;margin-top:9px}
+.mb-report-output-grid{grid-template-columns:minmax(0,1.35fr) minmax(320px,.85fr)}
+.mb-report-cycle-value{display:flex;align-items:baseline;gap:11px;margin-top:2px;color:#9a9a9a;font-size:15px}
+.mb-report-cycle-value strong{font-size:34px;font-weight:400;line-height:1.15;letter-spacing:-.05em;color:#171717;font-variant-numeric:proportional-nums}
+.mb-report-cycle-note{font-size:14px;color:#9a9a9a;margin-top:13px}
+.mb-report-data-warning{margin-top:17px;font-size:14px;line-height:1.4;color:#888;display:flex;align-items:flex-start;gap:7px}
+.mb-report-data-warning svg{flex:none;margin-top:2px}
+.mb-report-target-form{display:flex;flex-direction:column;gap:17px;padding:6px 0 12px}
+.mb-report-target-form input{font-variant-numeric:proportional-nums}
+.mb-report-page .mb-analytics-dashboard{max-width:none}
+.mb-report-page .mb-revenue-panel{margin-top:0}
+.mb-report-page .mb-panel-head .ui-button{white-space:nowrap}
+@media(max-width:1050px){.mb-report-secondary-grid{grid-template-columns:1fr}.mb-report-output-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.mb-report-content .view-header{flex-direction:column}.mb-report-toolbar{align-items:flex-start}.mb-report-period-label{width:100%}}
+@media(max-width:550px){.mb-report-secondary-panel .mb-outcome-grid{grid-template-columns:1fr 1fr}.mb-report-tabs{width:100%}.mb-report-tabs button{flex:1}.mb-report-page .mb-analytics-panel{padding:19px 16px}.mb-report-pace-header strong{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.mb-report-tabs button,.mb-report-track>span{transition:none}}

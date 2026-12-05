@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="trunk"><path d="M6 6.5v11"/></g>
+  <g data-part="branch"><path d="M6 9q0 3 4.5 3H16"/></g>
+  <g data-part="nodes"><circle cx="6" cy="4.75" r="1.75"/><circle cx="6" cy="19.25" r="1.75"/><circle cx="17.75" cy="12" r="1.75"/></g>
+</svg>

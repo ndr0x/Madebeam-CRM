@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="body"><path d="M19.5 10V8A2.25 2.25 0 0 0 17.25 5.75H6.5A2.25 2.25 0 0 0 4.25 8v8.5a2.25 2.25 0 0 0 2.25 2.25h10.75a2.25 2.25 0 0 0 2.25-2.25v-1"/></g>
+  <g data-part="pocket"><rect x="14.5" y="10" width="6" height="5" rx="1.5"/></g>
+  <g data-part="clasp"><circle cx="17.25" cy="12.5" r="0.5" fill="currentColor" stroke="none"/></g>
+</svg>

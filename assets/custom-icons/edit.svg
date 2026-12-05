@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path data-part="pencil" d="M4.25 16.75 16.25 4.75q1.25-1.25 2.5 0l.5.5q1.25 1.25 0 2.5l-12 12h-3Z"/>
+  <path data-part="cap" d="m14.5 6.5 3 3"/>
+</svg>

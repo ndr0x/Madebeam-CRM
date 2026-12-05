@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="ring"><circle cx="12" cy="12" r="8"/></g>
+  <g data-part="needle"><path d="M10.4635 10.1788 L14.6462 8.7846A0.45 0.45 0 0 1 15.2154 9.3538 L13.8212 13.5365A0.45 0.45 0 0 1 13.5365 13.8212 L9.3538 15.2154A0.45 0.45 0 0 1 8.7846 14.6462 L10.1788 10.4635A0.45 0.45 0 0 1 10.4635 10.1788Z"/></g>
+</svg>

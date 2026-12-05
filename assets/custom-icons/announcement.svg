@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="horn"><path d="M5.25 9h3L18 5q.75-.3.75.5v11q0 .8-.75.5l-9.75-4h-3A1.25 1.25 0 0 1 4 11.75v-1.5A1.25 1.25 0 0 1 5.25 9Z"/></g>
+  <g data-part="handle"><path d="m7.5 13 1.25 6q.15.75.9.75h2.1q.75 0 .5-.75l-1.5-5"/></g>
+  <g data-part="sound"><path d="M21 9v4"/></g>
+</svg>

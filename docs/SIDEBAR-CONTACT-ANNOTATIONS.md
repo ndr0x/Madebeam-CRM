@@ -1,0 +1,10 @@
+# Sidebar and contact annotations
+
+- The supplied `tool icon.jpg` is copied unchanged to `web/assets/madebeam-workspace.jpg`. It replaces the sidebar SVG only, displayed as a 28px image with 6px corners. The favicon and other SVG artwork are retained.
+- `--sidebar-w:244px` now owns both the desktop grid track and the sidebar's explicit width/min-width. The mobile navigation sheet uses the same width. Desktop collapse uses a zero-width track and hidden rail.
+- The collapse button is in the brand header beside Search/Create; the mid-rail hover control is removed. The collapsed desktop reopen button sits at the top left, with room reserved in the adjacent header.
+- The active-link background was missing from the selected-state rule. Both `.active` and `aria-current=page` now retain the neutral filled selection after pointer release. Font weight remains 400.
+- Contact inspectors have a dedicated expand button using the approved `external-link` SVG already in the icon registry. It opens the existing full contact drawer, preserving that artwork and feature set. Closing it returns to the compact inspector. Edits/tasks launched from a compact inspector or this expanded inspector return to compact context; they do not reopen the full drawer automatically. Full details launched from other existing workflows retain their original return behavior.
+- Expansion is transient UI state, never stored in workspace records/preferences. Navigation clears the expansion/return context. Closing expansion restores keyboard focus to its trigger.
+
+Regression checks cover the image hash, 244px sidebar contract, persistent selection styles, header toggle, explicit-only expansion, cancel/save return behavior, record switching, navigation, and existing call/note continuity. The DOM test engine cannot evaluate `lch()` colors, so its dark-theme cascade test substitutes a test-only sentinel for `--selected`; the production Linear dark palette is unchanged. These checks do not replace live browser visual QA.

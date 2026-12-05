@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+const app = readFileSync(new URL('../src/App.tsx', import.meta.url), 'utf8');
+const css = readFileSync(new URL('../src/index.css', import.meta.url), 'utf8');
+const row = app.match(/<div className="workspace-stage-row">(.*?)<\/div>/s)?.[1];
+assert.ok(row, 'Call Desk status row exists');
+assert.match(row, /<button type="button" className=\{`ui-pill stage-select-pill/);
+assert.match(row, /<IconChevronDown size=\{14\} aria-hidden="true"\/>\<\/button>/);
+assert.ok(!row.includes('stage-chevron'), 'No separate chevron button remains');
+assert.match(css, /\.stage-select-pill\{[^}]*gap:8px/);
+assert.match(row, /onClick=\{\(\)=>setOpportunityOpen\(true\)\}/);
+console.log('Call Desk status dropdown chevron is inside the pill; existing action retained.');

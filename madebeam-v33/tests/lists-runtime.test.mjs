@@ -1,0 +1,53 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import vm from 'node:vm';
+const source=name=>fs.readFileSync(new URL('../public/assets/'+name,import.meta.url),'utf8');
+const storage=()=>{const entries=new Map();return {getItem:k=>entries.get(k)||null,setItem:(k,v)=>entries.set(k,v),removeItem:k=>entries.delete(k)};};
+const safe=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+test('Lists boots as a separate library and renders canonical counts without starting a call or writing records',async()=>{
+ let reads=0,writes=0;const listeners=[],s={state:{page:'lists',accounts:[],contacts:[],batches:[],call:{active:false,ended:false}},htmlSafe:safe,icon:()=>'<svg></svg>',renderPage:()=>'',renderShell:()=>'',renderDialer:()=>'',crmItems:()=>[],crmGrid:()=>'',crmToolbar:()=>'',mb13UpdateStage:()=>{},logCall:async()=>{},setTimeout,clearTimeout,sessionStorage:storage(),localStorage:storage(),crypto:{randomUUID:()=> 'runtime-id'},document:{querySelector:()=>null,addEventListener:(name,fn)=>listeners.push({name,fn})},window:{addEventListener:()=>{},MadebeamToolbarV20:{leaveScope:()=>{}}},fetch:async(_url,options)=>{reads++;if(options?.method)writes++;return {ok:true,json:async()=>({revision:0,folders:[],previousBatches:[],items:[{id:'l1',name:'Agency <research>',companyCount:2,personCount:3,updatedAt:'2026-11-02T12:00:00Z',archived:false,favorite:false}]})};}};
+ s.render=()=>{s.output=vm.runInContext('renderPage()',s);};vm.createContext(s);vm.runInContext(source('lists-v37.js'),s);await new Promise(r=>setImmediate(r));
+ assert.equal(writes,0);assert.equal(reads,1);assert.match(s.output,/Agency &lt;research&gt;/);assert.match(s.output,/2 companies · 3 people/);assert.doesNotMatch(s.output,/Download CSV template|Preparation guide/);assert.match(s.output,/Previous calling lists/);assert.doesNotMatch(s.output,/<research>/);assert.equal(typeof s.window.MadebeamLists.afterBuyerDecision,'function');
+ const b={dataset:{lists:'section',value:'Archived'}};await listeners.find(x=>x.name==='click').fn({target:{closest:selector=>selector==='[data-lists]'?b:null},preventDefault(){},stopImmediatePropagation(){}});assert.doesNotMatch(s.output,/Agency &lt;research&gt;/);assert.equal(writes,0);
+});
+test('list toolbar scope does not persist master views and preserves the selected record when opening its page',()=>{
+ let masterWrites=0,listWrites=0;const s={htmlSafe:safe,crmExtra:{},crmUI:{columns:{Companies:['name','status'],People:['name','title']},sort:'name',sortDir:1,filters:{},view:'All',selectedType:null,selectedId:null},crmDefaults:{Companies:['name','status'],People:['name','title']},crmColumns:{Companies:[['name','Name'],['status','Status']],People:[['name','Name'],['title','Title']]},state:{page:'accounts',contactTab:'Companies',accountFilter:'All accounts',search:'master search',accounts:[],contacts:[]},crmStore:()=>masterWrites++,crmItems:()=>[],crmToolbar:()=>'',render:()=>{},icon:()=>'',document:{addEventListener:()=>{},querySelector:()=>null,querySelectorAll:()=>[]},window:{addEventListener:()=>{},MadebeamLists:{saveView:()=>listWrites++}}};vm.createContext(s);vm.runInContext(source('record-toolbar-v20.js'),s);
+ const api=s.window.MadebeamToolbarV20,before=JSON.stringify(api.getState()),columns=JSON.stringify(s.crmUI.columns);
+ api.enterScope('l1:Companies','Companies',{columns:['name'],filters:{stage:'Qualified'}});assert.equal(s.crmUI.filters.stage,'Qualified');api.applyView('All');assert.equal(masterWrites,0);assert.equal(listWrites,1);
+ s.state.page='record';s.state.contactTab='People';s.crmUI.selectedType='person';s.crmUI.selectedId='p1';api.leaveScope();assert.equal(JSON.stringify(api.getState()),before);assert.equal(JSON.stringify(s.crmUI.columns),columns);assert.equal(s.crmUI.selectedId,'p1');assert.equal(s.state.contactTab,'People');assert.equal(s.state.search,'master search');
+ s.state.page='accounts';api.applyView('All');assert.equal(masterWrites,1);
+});
+
+test('CSV field matching reviews the file and allows a retry after a failed request',async()=>{
+ const full=source('lists-v37.js');
+ const helpers=full.slice(full.indexOf(' const importFields='),full.indexOf(' const selectedPair='));
+ const dialog=full.slice(full.indexOf(' async function importDialog('),full.indexOf(' async function simpleInput('));
+ const elements=new Map(),events={},calls=[],errors=[];
+ const control=()=>({value:'',innerHTML:'',textContent:'',hidden:true,classList:{add(){},remove(){}},click(){}});
+ for(const key of ['#mlImportName','#mlImportPreview','#mlCSVFile','.ml-csv-dropzone','.ml-import-name','.ml-upload-selection','.ml-import-steps','.ml-import-intro','[data-import-start]','.ml-url-source form'])elements.set(key,control());
+ elements.get('.ml-url-source form').closest=()=>control();
+ elements.get('.ml-upload-selection').querySelector=()=>control();
+ const d={body:{querySelector:key=>elements.get(key),addEventListener:(name,handler)=>events[name]=handler},node:{classList:{add(){}}},handle:{},error:e=>errors.push(e?.message||e)};
+ let fail=true;
+ const s={modal:async()=>d,esc:safe,ui:{detail:null},formatIcon:()=>'<svg/>',icon:()=>'<svg/>',csvCloudUploadIcon:()=>'<svg/>',AbortController,setTimeout,clearTimeout,api:async(path,body)=>{calls.push({path,body});if(fail)throw Error('Network unavailable');return {rows:[],counts:{Matched:0,New:0},previewId:'preview-1'};}};
+ vm.createContext(s);
+ vm.runInContext(helpers+dialog+';this.open=importDialog;',s);
+ await s.open(null);
+ const file={name:'November agencies.csv',size:62,text:async()=> 'company_name,company_domain\nNorthstar,northstar.example'};
+ elements.get('#mlCSVFile').onchange({target:{files:[file]}});
+ await new Promise(resolve=>setImmediate(resolve));
+ assert.equal(calls.length,0);
+ assert.equal(elements.get('#mlImportName').value,'November agencies');
+ const click=key=>events.click({target:{closest:()=>({dataset:{},hasAttribute:name=>name===key})}});
+ await click('data-import-start');
+ assert.match(elements.get('#mlImportPreview').innerHTML,/Match your columns/);
+ await click('data-import-inspect');
+ assert.equal(calls.length,1);
+ assert.equal(calls[0].body.name,'November agencies');
+ assert.match(elements.get('#mlImportPreview').innerHTML,/Try review again/);
+ assert.doesNotMatch(elements.get('#mlImportPreview').innerHTML,/m35-spinner/);
+ assert.ok(errors.includes('Network unavailable'));
+ fail=false;
+ await click('data-import-retry');
+ assert.equal(calls.length,2);
+ assert.match(elements.get('#mlImportPreview').innerHTML,/ml-preview-counts/);
+ d.handle.onClose();
+});

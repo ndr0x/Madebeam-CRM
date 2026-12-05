@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+
+const read = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
+const mainCSS = read('src/index.css');
+const mainHTML = read('index.html');
+const tips = read('src/components/global-tooltip.css');
+const gallery = read('src/screens/DesignSystem.tsx');
+assert.match(mainCSS, /@font-face\s*\{/);
+assert.match(mainCSS, /font-family:\s*'Port Sans'/);
+assert.match(mainCSS, /url\('\/fonts\/PortSans-Regular\.woff2'\) format\('woff2'\)/);
+assert.match(mainCSS, /font-style:\s*normal/);
+assert.match(mainCSS, /font-weight:\s*400/);
+assert.match(mainCSS, /font-display:\s*swap/);
+assert.match(mainCSS, /--font-sans:\s*'Port Sans'/);
+assert.match(mainCSS, /font-synthesis:\s*none/);
+assert.match(mainCSS, /button,input,textarea,select\{font:inherit\}/);
+assert.match(tips, /font:400 12px\/1\.35 var\(--font-sans\)/);
+assert.match(gallery, /Port Sans · Regular \(400\)/);
+assert.doesNotMatch(mainHTML, /fonts\.googleapis\.com|fonts\.gstatic\.com|family=Inter/);
+assert.doesNotMatch(mainCSS + mainHTML, /JemsSans|ss01|--font-sans:\s*'Inter'/);
+console.log('PASS Port Sans Regular typography: local WOFF2 reference, regular default, inherited tooltips, no external font requests.');

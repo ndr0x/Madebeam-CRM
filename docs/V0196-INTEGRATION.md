@@ -1,0 +1,39 @@
+# Madebeam v0.19.6 integration checkpoint
+
+The integration checkout preserves the existing Sites project, authorization, D1 and R2 bindings, and legacy UI. The React source starts from the supplied v0.19.6 prototype and its three verified build fixes. The protected `/workspace-v0196` preview is opt-in. The original frontend and hosting checkouts retain their existing changes.
+
+## Connected workflows
+
+- Records shows existing D1 companies, people, activities, tasks, opportunities and saved lists. Stable IDs distinguish companies with the same name. Legacy company-name links resolve only when unambiguous.
+- Authorized operators can create and edit companies and people, log notes, manage saved lists, and create, complete, reopen, reprioritize and archive ordinary tasks. Existing workflow-linked tasks retain their owning workflow. Archived lists keep their history and member records.
+- Tasks & Activities and the Command Center read the same server data. Protected commands validate origin, relationships and the last observed revision. Successful requests are replayable with the same idempotency key. Existing suppression cannot be cleared by the new person editor.
+- Opportunities keeps the existing kanban, table and detail screens. The preview saves new deals, open stage moves, dated next actions, the Qualified checklist and MEDDIC evidence. MEDDIC activity links are checked against the exact company. Existing closing, payment and agreement workflows remain available from the current CRM.
+- Calling Batches supports creating and archiving preview batches, adding and removing people by their exact record IDs, and returning to batch links after reload. Preview batches have their own D1 workspace namespace so membership changes leave the legacy live dial queue intact.
+- CSV import uses the existing column-mapping dialog. Review the server's exact matches, new contacts, duplicates and skipped line numbers before committing. A commit creates records and batch membership together or returns an error. Existing contacts keep their saved details and Do Not Call status.
+- Call Desk can resume the selected person and active simulated call after a reload. Cancellation leaves the person unattempted. No-answer and connected wrap-up save distinct outcomes, and any follow-up created in wrap-up appears in the simulated Call Desk. Simulation eligibility, attempts and outcomes never grant live calling permission or enter live call history.
+
+## Phase changes
+
+| Phase | Files | Preserved behavior and visible differences |
+| --- | --- | --- |
+| 1 · Authenticated reads | `app/madebeam-runtime.ts`, `madebeam-v33/production/entry.mjs`, `madebeam-v33/production/app-records.mjs`, `frontend/src/main.tsx`, `frontend/src/lib/hosted-records.ts`, build and test scripts | The authorized shell reads paged workspace data and resolves stable record links. The supplied styles, navigation and components remain available in the prototype. The connected preview has loading, error and unavailable states. |
+| 2 · Core writes | `madebeam-v33/production/app-record-commands.mjs`, `madebeam-v33/production/app-opportunities.mjs`, `frontend/src/App.tsx`, existing Records, Tasks & Activities, Opportunities and MEDDIC components, `madebeam-v33/tests/production-http.test.mjs` | Existing editors and stage controls persist against the hosted data model. The preview reports failed saves and preserves the editor draft. Closing a deal in the preview reports where to provide the required evidence. |
+| 3 · Calling Batches and simulated Call Desk | `madebeam-v33/production/app-batches.mjs`, `app-batch-imports.mjs`, `app-simulation.mjs`, record handlers, `frontend/src/screens/CallingBatches.tsx`, `frontend/src/App.tsx`, shared CSV parser, hosted client and HTTP tests | Existing screens, mapping, Call Island and wrap-up controls are reused. The connected preview adds an explicit review of server matches, save errors and simulation labels. Stylesheets are unchanged. |
+
+## Local preview
+
+From this checkout run `npm ci`, `npm --prefix frontend ci`, `npm run check` and `npm run build`. Both dependency trees are pinned. Run `npm run preview:records` to start the built Worker with ephemeral D1 and R2, fictional records, and a loopback-only test account. The command prints the URL and fixture sign-in. Set `MADEBEAM_PREVIEW_FONT` to the owned Port Sans WOFF2 path to check typography. It is loaded into the local R2 binding. Set `MADEBEAM_PREVIEW_PORT` if port 5198 is in use.
+
+For an isolated deployed preview, `CRM_V0196_PREVIEW=true` enables the protected shell and reads. `CRM_V0196_WRITES=true` additionally enables the connected writes. Both flags default to disabled. The current production shell remains on `/`. The font key is `v0196/brand/PortSans-Regular.woff2`.
+
+## Verification and boundaries
+
+- The built Worker was checked in the browser using the existing sign-in, Companies, People, Notes, and record task UI. A new exact company/person relationship, note, and completed task were observed after reload. The fixture preview contains two same-name companies to exercise stable IDs.
+- The built Worker smoke test covered authentication, asset and Port Sans delivery, saved list membership, opportunity creation and replay, closing guardrails, an open-stage move, a company-linked MEDDIC source, and persisted task completion.
+- The production build, 168 hosted tests, and the full frontend regression suite passed. All 17 prototype stylesheets match the handoff source byte for byte. Browser verification covered Records and manual batch membership. Full screen-by-screen visual comparison remains pending.
+- A read-only Sites check confirmed the existing production URL remains active and the D1 bindings include the workspace, epoch, files and replay tables. That check did not export authentication data or private R2 objects.
+- The frontend and hosted regression suites cover archive-safe list membership, protected reads, revisions, duplicate submits, origin checks, invalid links, suppression preservation, generated route parity, and existing backend workflows. The generation repair preserves the existing account-count and call follow-up behavior.
+- Calling Batches HTTP tests cover case-insensitive names, idempotent creation, stale revisions, atomic rejection of missing members, unique saved membership, archive, and unchanged person suppression and call ledger. Browser verification created a batch, added a fictional person marked Do not call, and reloaded the batch detail to confirm both membership and suppression persisted. The full build and regression suite passed with no stylesheet changes.
+- Import accepts UTF-8 CSV, TSV or semicolon-delimited data up to 6 MB, 2,000 data rows and 512 columns. Raw files are private R2 objects. Preview metadata expires after one hour. An import requires a current workspace revision, and an expired preview must be recreated. Successful commits remove the staged object. Later previews prune expired drafts and their objects.
+- Calling tests cover import preview, confirmation, atomic commit, replay, stale previews, preserved suppression, simulation cancellation, no-answer outcomes, connected wrap-up and saved follow-ups. An authenticated HTTP smoke test against the built Worker exercised the same workflows, including assisted advancement and a fresh read of the saved session and follow-up. The browser opened the import dialog and disconnected at the file picker.
+- Remaining implementation includes the approved closing-evidence path for the new frontend, embedded Outreach, reporting reconciliation, files, and workspace settings and preferences. Full automated visual acceptance, the matched production D1/R2 restore rehearsal, and production cutover are still pending. No hosted data was imported, no production settings or permissions changed, and no real call was placed. No schema migration was needed for this checkpoint.

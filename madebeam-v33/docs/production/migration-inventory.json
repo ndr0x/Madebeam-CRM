@@ -1,0 +1,302 @@
+{
+  "source": "G:\\Work 2026\\CRM\\madebeam-crm-v33\\qa\\integration-v35.sqlite",
+  "generatedAt": "2026-11-01T18:22:00.324Z",
+  "storeRevisions": {
+    "core": 128,
+    "ops": 7,
+    "records": 39,
+    "cadences": 7,
+    "lists": 5,
+    "listImports": 1
+  },
+  "counts": {
+    "workspace_stores": 6,
+    "call_attempts": 0,
+    "note_attachments": 0,
+    "audit_log": 173,
+    "provider_events": 0,
+    "schema_migrations": 1,
+    "note_drafts": 2
+  },
+  "companies": [
+    {
+      "id": "a_import_1793529838559_0",
+      "name": "Microsoft",
+      "domain": "microsoft.com",
+      "people": [
+        {
+          "id": "p_import_1793529838559_0",
+          "name": "Satya Nadella"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838559_1",
+      "name": "Google",
+      "domain": "google.com",
+      "people": [
+        {
+          "id": "p_import_1793529838559_1",
+          "name": "Sundar Pichai"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838559_2",
+      "name": "Retool",
+      "domain": "retool.com",
+      "people": [
+        {
+          "id": "p_import_1793529838559_2",
+          "name": "David Hsu"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838559_3",
+      "name": "PayPal",
+      "domain": "paypal.com",
+      "people": [
+        {
+          "id": "p_import_1793529838559_3",
+          "name": "Enrique Lores"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838559_4",
+      "name": "Pinterest",
+      "domain": "pinterest.com",
+      "people": [
+        {
+          "id": "p_import_1793529838559_4",
+          "name": "Bill Ready"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838559_5",
+      "name": "Stripe",
+      "domain": "stripe.com",
+      "people": [
+        {
+          "id": "p_import_1793529838559_5",
+          "name": "Patrick Collison"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838559_6",
+      "name": "Shopify",
+      "domain": "shopify.com",
+      "people": [
+        {
+          "id": "p_import_1793529838559_6",
+          "name": "Tobi Lütke"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_7",
+      "name": "Salesforce",
+      "domain": "salesforce.com",
+      "people": [
+        {
+          "id": "p_import_1793529838560_7",
+          "name": "Marc Benioff"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_8",
+      "name": "Adobe",
+      "domain": "adobe.com",
+      "people": [
+        {
+          "id": "p_import_1793529838560_8",
+          "name": "Shantanu Narayen"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_9",
+      "name": "Figma",
+      "domain": "figma.com",
+      "people": [
+        {
+          "id": "p_import_1793529838560_9",
+          "name": "Dylan Field"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_10",
+      "name": "Notion",
+      "domain": "notion.so",
+      "people": [
+        {
+          "id": "p_import_1793529838560_10",
+          "name": "Ivan Zhao"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_11",
+      "name": "Atlassian",
+      "domain": "atlassian.com",
+      "people": [
+        {
+          "id": "p_import_1793529838560_11",
+          "name": "Mike Cannon-Brookes"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_12",
+      "name": "HubSpot",
+      "domain": "hubspot.com",
+      "people": [
+        {
+          "id": "p_import_1793529838560_12",
+          "name": "Yamini Rangan"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_13",
+      "name": "Slack",
+      "domain": "slack.com",
+      "people": [
+        {
+          "id": "p_import_1793529838560_13",
+          "name": "Rob Seaman"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_14",
+      "name": "Datadog",
+      "domain": "datadoghq.com",
+      "people": [
+        {
+          "id": "p_import_1793529838560_14",
+          "name": "Olivier Pomel"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_15",
+      "name": "Snowflake",
+      "domain": "snowflake.com",
+      "people": [
+        {
+          "id": "p_import_1793529838560_15",
+          "name": "Sridhar Ramaswamy"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_16",
+      "name": "Vercel",
+      "domain": "vercel.com",
+      "people": [
+        {
+          "id": "p_import_1793529838560_16",
+          "name": "Guillermo Rauch"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_17",
+      "name": "Linear",
+      "domain": "linear.app",
+      "people": [
+        {
+          "id": "p_import_1793529838560_17",
+          "name": "Karri Saarinen"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_18",
+      "name": "Intercom",
+      "domain": "intercom.com",
+      "people": [
+        {
+          "id": "p_import_1793529838560_18",
+          "name": "Eoghan McCabe"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    },
+    {
+      "id": "a_import_1793529838560_19",
+      "name": "Twilio",
+      "domain": "twilio.com",
+      "people": [
+        {
+          "id": "p_import_1793529838560_19",
+          "name": "Khozema Shipchandler"
+        }
+      ],
+      "review": "Requires operator confirmation; a recognizable company name is not proof of a real prospect."
+    }
+  ],
+  "orphanContacts": [],
+  "legacyBatchIdentities": [
+    {
+      "batchId": "13b62926-ac81-4522-9881-0f0f56875223",
+      "accountId": "fictional-0",
+      "contactId": "buyer-0-other"
+    },
+    {
+      "batchId": "13b62926-ac81-4522-9881-0f0f56875223",
+      "accountId": "fictional-1",
+      "contactId": "buyer-1"
+    },
+    {
+      "batchId": "13b62926-ac81-4522-9881-0f0f56875223",
+      "accountId": "fictional-2",
+      "contactId": "buyer-2"
+    },
+    {
+      "batchId": "13b62926-ac81-4522-9881-0f0f56875223",
+      "accountId": "fictional-3",
+      "contactId": "buyer-3"
+    },
+    {
+      "batchId": "13b62926-ac81-4522-9881-0f0f56875223",
+      "accountId": "fictional-4",
+      "contactId": "buyer-4"
+    },
+    {
+      "batchId": "13b62926-ac81-4522-9881-0f0f56875223",
+      "accountId": "fictional-5",
+      "contactId": "buyer-5"
+    }
+  ],
+  "approved": true,
+  "fingerprint": "0e1b4d0706d07f67dd3364e6f800b7ae85a0d69042badfdcff815baf02252136",
+  "decision": "Exclude all 20 as test data; start clean",
+  "approvedCompanyIds": [],
+  "approvedPersonIds": [],
+  "excludeLegacyBatches": true
+}

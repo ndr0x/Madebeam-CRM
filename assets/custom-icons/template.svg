@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="sheet"><path d="M7 3.25h10a2 2 0 0 1 2 2v7.5l-8 8H7a2 2 0 0 1-2-2V5.25a2 2 0 0 1 2-2Z"/></g>
+  <g data-part="fold"><path d="M11 20.75v-6a2 2 0 0 1 2-2h6"/></g>
+</svg>

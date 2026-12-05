@@ -1,0 +1,437 @@
+[
+  {
+    "group": "Navigation",
+    "name": "home",
+    "source": "Home 2.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "accounts",
+    "source": "User-supplied inline SVG \u00b7 2026-11-18"
+  },
+  {
+    "group": "Navigation",
+    "name": "company",
+    "source": "Building 2.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "folder",
+    "source": "Folder 1.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "open-folder",
+    "source": "Folder Open 1.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "phone",
+    "source": "Phone 2.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "automation",
+    "source": "Lightning 2.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "briefcase",
+    "source": "Briefcase 2.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "palette",
+    "source": "Palette.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "search",
+    "source": "Search 1.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "settings",
+    "source": "Settings 1.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "grid",
+    "source": "User-supplied inline SVG \u00b7 2026-11-18"
+  },
+  {
+    "group": "Navigation",
+    "name": "layers",
+    "source": "Layers 2.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "panel-left",
+    "source": "Panel Left 2.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "table",
+    "source": "Table 1.svg"
+  },
+  {
+    "group": "Navigation",
+    "name": "kanban",
+    "source": "Kanban 2.svg"
+  },
+  {
+    "group": "Calling",
+    "name": "microphone",
+    "source": "Microphone 2.svg"
+  },
+  {
+    "group": "Calling",
+    "name": "microphone-off",
+    "source": "Microphone Off 2.svg"
+  },
+  {
+    "group": "Calling",
+    "name": "headset",
+    "source": "Headphones 2.svg"
+  },
+  {
+    "group": "Calling",
+    "name": "video",
+    "source": "Video 2.svg"
+  },
+  {
+    "group": "Calling",
+    "name": "pause",
+    "source": "Pause 1.svg"
+  },
+  {
+    "group": "Calling",
+    "name": "sound-on",
+    "source": "Sound on.svg"
+  },
+  {
+    "group": "Calling",
+    "name": "sound-off",
+    "source": "Sound off.svg"
+  },
+  {
+    "group": "Calling",
+    "name": "stopwatch",
+    "source": "Stopwatch 1.svg"
+  },
+  {
+    "group": "Calling",
+    "name": "alarm-clock",
+    "source": "Alarm Clock 2.svg"
+  },
+  {
+    "group": "Calling",
+    "name": "calendar-check",
+    "source": "Owner-approved calendar.svg \u00b7 shared canonical artwork"
+  },
+  {
+    "group": "Records",
+    "name": "user-circle",
+    "source": "User Circle 2.svg"
+  },
+  {
+    "group": "Records",
+    "name": "user-add",
+    "source": "User Add 2.svg"
+  },
+  {
+    "group": "Records",
+    "name": "user-verified",
+    "source": "User Check 2.svg"
+  },
+  {
+    "group": "Records",
+    "name": "mail",
+    "source": "Mail 2.svg"
+  },
+  {
+    "group": "Records",
+    "name": "globe",
+    "source": "Globe 2.svg"
+  },
+  {
+    "group": "Records",
+    "name": "linkedin",
+    "source": "LinkedIn 1.svg"
+  },
+  {
+    "group": "Records",
+    "name": "document",
+    "source": "Document 1.svg"
+  },
+  {
+    "group": "Records",
+    "name": "note",
+    "source": "Sticky Note 2.svg"
+  },
+  {
+    "group": "Records",
+    "name": "paperclip",
+    "source": "Paperclip 2.svg"
+  },
+  {
+    "group": "Records",
+    "name": "copy",
+    "source": "Copy 2.svg"
+  },
+  {
+    "group": "Records",
+    "name": "tag",
+    "source": "Tag 2.svg"
+  },
+  {
+    "group": "Records",
+    "name": "star",
+    "source": "Star 1.svg"
+  },
+  {
+    "group": "Records",
+    "name": "link",
+    "source": "Link 2.svg"
+  },
+  {
+    "group": "Records",
+    "name": "calendar",
+    "source": "User-supplied inline SVG \u00b7 2026-11-18"
+  },
+  {
+    "group": "Records",
+    "name": "calendar-add",
+    "source": "Owner-approved calendar.svg \u00b7 shared canonical artwork"
+  },
+  {
+    "group": "Records",
+    "name": "calendar-date",
+    "source": "Owner-approved calendar.svg \u00b7 shared canonical artwork"
+  },
+  {
+    "group": "Records",
+    "name": "book",
+    "source": "Book stack.svg"
+  },
+  {
+    "group": "Records",
+    "name": "map",
+    "source": "Map 2.svg"
+  },
+  {
+    "group": "Records",
+    "name": "badge-check",
+    "source": "Badge Check 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "filter",
+    "source": "Filter 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "sliders",
+    "source": "Sliders Horizontal 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "sort-ascending",
+    "source": "Sort Ascending 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "more",
+    "source": "Three dots.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "edit",
+    "source": "Pen 1.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "trash",
+    "source": "Trash 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "check-circle",
+    "source": "Check Circle 1.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "warning",
+    "source": "Warning Triangle 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "info",
+    "source": "Info Circle 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "lock",
+    "source": "Lock 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "shield",
+    "source": "Shield 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "checklist",
+    "source": "Checklist 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "chevrons-up-down",
+    "source": "Chevrons Up Down 1.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "refresh",
+    "source": "Refresh 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "share",
+    "source": "Send.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "pin",
+    "source": "Pin 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "arrow-up-right",
+    "source": "Corner Arrow Up Right 1.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "back-circle",
+    "source": "Arrow Left Circle 1.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "toggle-down-circle",
+    "source": "Chevron Down Circle 1.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "upload",
+    "source": "Download 2.svg"
+  },
+  {
+    "group": "Controls",
+    "name": "download",
+    "source": "Upload 2.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "chart-line",
+    "source": "Chart Line 2.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "chart-bar",
+    "source": "Chart Bar 2.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "chart-square",
+    "source": "Chart Bar Square 2.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "progress-half",
+    "source": "Progress Circle Half 2.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "progress-quarter",
+    "source": "Progress Circle Quarter 1.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "progress-three-quarter",
+    "source": "Progress Circle Three Quarters 2.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "gauge",
+    "source": "Gauge 2.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "trending",
+    "source": "Chart Line 2.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "banknote",
+    "source": "Banknote 1.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "coins",
+    "source": "Coins 1.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "receipt",
+    "source": "Receipt 1.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "trophy",
+    "source": "Trophy 2.svg"
+  },
+  {
+    "group": "Analytics",
+    "name": "workflow",
+    "source": "Workflow 1.svg"
+  },
+  {
+    "group": "Calling",
+    "name": "clock",
+    "source": "Clock 2.svg"
+  },
+  {
+    "group": "CRM records",
+    "name": "wallet",
+    "source": "User-supplied inline SVG \u00b7 2026-11-18"
+  },
+  {
+    "group": "Tasks & activities",
+    "name": "priority-urgent",
+    "source": "Urgent flag \u00b7 reproduced from owner priority reference image \u00b7 2026-11-19"
+  },
+  {
+    "group": "Tasks & activities",
+    "name": "priority-high",
+    "source": "Original progress-three-quarter.svg from ZIP \u00b7 priority indicator"
+  },
+  {
+    "group": "Tasks & activities",
+    "name": "priority-medium",
+    "source": "Original progress-half.svg from ZIP \u00b7 priority indicator"
+  },
+  {
+    "group": "Tasks & activities",
+    "name": "priority-low",
+    "source": "Dotted progress ring \u00b7 reproduced from owner priority reference image \u00b7 2026-11-19"
+  },
+  {
+    "group": "Navigation",
+    "name": "tasks-activities",
+    "source": "Owner-supplied Tasks & activities inline SVG \u00b7 2026-11-19 \u00b7 24\u00d724, 1.8px stroke"
+  },
+  {
+    "group": "Account metrics",
+    "name": "handshake",
+    "source": "User-supplied handshake SVG \u00b7 2026-11-19 \u00b7 24\u00d724 \u00b7 1.5px stroke"
+  }
+]

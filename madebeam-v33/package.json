@@ -1,0 +1,31 @@
+{
+  "name": "madebeam-crm-telnyx",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node --disable-warning=ExperimentalWarning server/server.mjs",
+    "start": "node --disable-warning=ExperimentalWarning server/server.mjs",
+    "build:telnyx": "esbuild src/telnyx-sdk-entry.js --bundle --format=esm --platform=browser --target=es2022 --outfile=public/assets/telnyx-sdk.js",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check-source.mjs && npm test",
+    "restore": "node --disable-warning=ExperimentalWarning scripts/restore.mjs",
+    "credentials:install": "node scripts/install-credentials.mjs",
+    "scenario": "node scripts/scenario-22-days.mjs",
+    "font:install": "node scripts/install-font.mjs",
+    "build:hosted-runtime": "node scripts/build-hosted-runtime.mjs",
+    "stage:sites": "node scripts/stage-hosted.mjs"
+  },
+  "dependencies": {
+    "@telnyx/webrtc": "^2.28.0",
+    "better-auth": "1.7.15",
+    "drizzle-orm": "^0.45.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "typescript": "5.9.3"
+  }
+}

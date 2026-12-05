@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="lid"><rect x="4.25" y="8.75" width="15.5" height="4" rx="1.25"/></g>
+  <g data-part="box"><path d="M6 12.75v6q0 1 1 1h10q1 0 1-1v-6"/></g>
+  <g data-part="ribbon"><path d="M12 8.75v11"/></g>
+  <g data-part="bow"><path d="M12 8.75H8.5a2.25 2.25 0 0 1 1-4.25Q11.5 5.25 12 8.75q.5-3.5 2.5-4.25a2.25 2.25 0 0 1 1 4.25Z"/></g>
+</svg>

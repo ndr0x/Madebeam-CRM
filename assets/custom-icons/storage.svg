@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="folder"><path d="M6.25 5.25h3q.75 0 1.25.5L12 7.25h5.75A2.25 2.25 0 0 1 20 9.5v8.25A2.25 2.25 0 0 1 17.75 20H6.25A2.25 2.25 0 0 1 4 17.75V7.5a2.25 2.25 0 0 1 2.25-2.25Z"/></g>
+  <g data-part="shelf"><path d="M4 11h16"/></g>
+</svg>

@@ -1,0 +1,50 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {NEXT_CALL_INTERVALS, nextCallDueDate, createCallWrapUp} from '../src/lib/sales-workflow.ts';
+import {dispositions} from '../src/data/demo.ts';
+
+const app=readFileSync(new URL('../src/App.tsx',import.meta.url),'utf8');
+const dialog=readFileSync(new URL('../src/components/CallWrapUpDialog.tsx',import.meta.url),'utf8');
+const css=readFileSync(new URL('../src/screens/sales-workflow.css',import.meta.url),'utf8');
+assert.deepEqual(NEXT_CALL_INTERVALS,[1,3,15,30,60]);
+const day=new Date(2026,10,19,23,55);
+const expected=['2026-11-20','2026-11-22','2026-12-04','2026-12-19','2027-01-18'];
+for(const [i,days] of NEXT_CALL_INTERVALS.entries()){
+ const due=nextCallDueDate(days,day);
+ assert.equal(due,expected[i]);
+ const saved=createCallWrapUp({contactId:'c2',dispositionId:'no-answer',connected:false,note:'No answer',followUp:{title:'Retry call',due}},dispositions,()=>`test-${i}`,'2026-11-19T23:55:00Z');
+ assert.equal(saved.task?.due,expected[i]);
+ assert.equal(saved.task?.contactId,'c2');
+}
+assert.equal(nextCallDueDate(1,new Date(2028,1,28)),'2028-02-29');
+assert.equal(nextCallDueDate(3,new Date(2028,1,28)),'2028-03-02');
+assert.throws(()=>nextCallDueDate(5,new Date(2026,10,19)));
+assert.ok(app.includes("useEffect(()=>{setWrapOpen(phase==='wrap')},[phase])"),'Ending any call should open the popup');
+assert.ok(app.includes("phase==='wrap'&&wrapOpen"),'Wrap-up must be a modal controlled by the call phase');
+assert.ok(app.includes("onEndCall={()=>phase==='dialing'?cancelBeforeConnection():setPhase('wrap')}"),'Only connected calls should enter wrap-up from the Call Island');
+assert.ok(app.includes('const cancelBeforeConnection=useCallback'),'Dialing must have a cancellation path without wrap-up');
+assert.ok(app.includes("setCalls(n=>Math.max(0,n-1))"),'Cancelled simulations should not count as attempts');
+assert.ok(app.includes("<Button onClick={logNoAnswer}"),'No answer should log in one step, without wrap-up');
+assert.ok(app.includes("dispositionId:'no-answer',connected:false,note:''"),'No answer must persist a call attempt');
+assert.ok(dialog.includes('Prospect qualification'),'Connected wrap-up must offer a separate qualification choice');
+assert.ok(app.includes('setWrapOpen(true)}>Complete wrap-up'),'Dismissal must preserve a way to finish logging');
+assert.ok(app.includes('nextCallDueDate(followUpDays)'),'Save must derive callback task date from the selected interval');
+assert.ok(app.includes('shouldSchedule?{title:followUpTitle,due:followUpDate}:undefined'),'Save must persist callback as linked follow-up');
+assert.ok(app.includes("!['dnc','not-fit'].includes(disposition)"),'Suppressed outcomes must not schedule callbacks');
+assert.ok(dialog.includes('Modal open={open}'),'Wrap-up must reuse shared popup primitive');
+assert.ok(dialog.includes('DispositionPicker answered={answered}'),'Same outcome choices must be preserved');
+assert.ok(dialog.includes('NEXT_CALL_INTERVALS.map'),'All callback presets must be rendered');
+assert.ok(dialog.includes('aria-pressed={nextCallDays===days}'),'Preset selection must be accessible');
+assert.ok(dialog.includes('scheduleNextCall&&callbackAllowed'),'Scheduling must remain optional and protected for non-callable outcomes');
+assert.ok(!dialog.includes('DatePicker'),'No calendar in the post-call flow');
+assert.ok(css.includes('.mb-wrap-preset.selected'),'Selected quick date must have an explicit visual state');
+// Outcome and callback chips indicate selection through fill only, without a check glyph or stroke.
+const dispositionPicker=readFileSync(new URL('../src/components/dialer.tsx',import.meta.url),'utf8');
+const baseCss=readFileSync(new URL('../src/index.css',import.meta.url),'utf8');
+assert.ok(!dialog.includes('IconCheck'),'Date presets must not render checkmark icons');
+assert.ok(!dispositionPicker.includes('IconCheck'),'Disposition options must not render checkmark icons');
+assert.match(dispositionPicker,/aria-pressed=\{value===d.id\}/,'Selected outcome must retain semantic pressed state');
+assert.match(dialog,/aria-pressed=\{nextCallDays===days\}/,'Selected callback must retain semantic pressed state');
+assert.match(baseCss,/\.outcome-chip\.chosen\{[^}]*border:0;[^}]*background:#f0f0f0/,'Active outcome must be grey-filled and borderless');
+assert.match(css,/\.mb-wrap-preset\.selected\{[^}]*background:#f0f0f0;[^}]*border:0;/,'Active callback must be grey-filled and borderless');
+console.log('PASS popup call wrap-up: quick callbacks, dates, protected outcomes, save wiring.');

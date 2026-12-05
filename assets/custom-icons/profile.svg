@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="boundary"><circle cx="12" cy="12" r="8.5"/></g>
+  <g data-part="person"><circle cx="12" cy="8.25" r="2"/><path d="M6 18q.75-4.25 6-4.25T18 18"/></g>
+</svg>

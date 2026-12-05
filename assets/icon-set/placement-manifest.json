@@ -1,0 +1,2218 @@
+{
+  "summary": {
+    "version": "1.2.0",
+    "date": "2026-10-25",
+    "canonical": 80,
+    "exact": 43,
+    "derived": 9,
+    "custom": 28
+  },
+  "areas": {
+    "shell": {
+      "routes": [
+        "all"
+      ],
+      "icons": {
+        "home": "Home navigation",
+        "people": "People navigation",
+        "company": "Companies navigation",
+        "list": "Lists navigation and saved lists",
+        "sequence": "Engage group and Sequences navigation",
+        "phone": "Open dialer and Calls navigation",
+        "task": "Tasks navigation",
+        "calendar": "Calendar and Upcoming work",
+        "deal": "Win deals group and Deals navigation",
+        "analytics": "Analytics navigation",
+        "settings": "Settings navigation",
+        "search": "Global search and Prospect group",
+        "grid": "Tools and planning",
+        "sidebar": "Navigation toggle",
+        "add": "Create menu",
+        "chevron-down": "Collapsible navigation groups",
+        "chevron-up": "Expanded controls",
+        "chevron-left": "Previous controls",
+        "chevron-right": "Next controls",
+        "appearance": "Theme shortcut",
+        "more": "Overflow menus",
+        "close": "Dismiss controls"
+      }
+    },
+    "home": {
+      "routes": [
+        "home"
+      ],
+      "icons": {
+        "people": "People metric and People to connect with",
+        "deal": "Open pipeline metric and Active opportunities",
+        "phone": "Calls today metric",
+        "task": "Open tasks metric and Tasks to follow up",
+        "calendar": "On your calendar",
+        "upload": "Import people",
+        "add": "Create task",
+        "arrow-right": "Continue actions",
+        "overdue": "Overdue dates"
+      }
+    },
+    "records": {
+      "routes": [
+        "people",
+        "companies",
+        "lists"
+      ],
+      "icons": {
+        "people": "People page and record type",
+        "person": "Name and Owner properties",
+        "company": "Company page and property",
+        "list": "Lists page and repeated list rows",
+        "label": "Job title and stage properties",
+        "mail": "Email property",
+        "phone": "Phone property and call action",
+        "globe": "Company website",
+        "location": "Geographic location",
+        "history": "Last interaction",
+        "calendar": "Created date",
+        "favorite": "Saved contact",
+        "image": "Profile photo",
+        "search": "Record search",
+        "filter": "Record filters",
+        "sort": "Ordering",
+        "sort-direction": "Sort direction",
+        "view-options": "Display properties",
+        "board": "Board switch",
+        "grid": "Default view",
+        "copy": "Copy email and phone",
+        "external-link": "Open website or profile",
+        "download": "Export records",
+        "upload": "Import records",
+        "add": "Add records",
+        "more": "Record menus",
+        "edit": "Edit record",
+        "delete": "Delete record"
+      }
+    },
+    "contact": {
+      "routes": [
+        "people"
+      ],
+      "icons": {
+        "person": "Contact details heading",
+        "list": "Lists heading",
+        "note": "Notes heading and editor",
+        "history": "Activity tab and timeline",
+        "task": "Tasks tab",
+        "phone": "Call action",
+        "favorite": "Save contact",
+        "edit": "Edit contact",
+        "add": "Add note or task",
+        "label": "Contact stage",
+        "clock": "Interaction time"
+      }
+    },
+    "sequences": {
+      "routes": [
+        "sequences"
+      ],
+      "icons": {
+        "sequence": "Page identity and sequence rows",
+        "phone": "Call step",
+        "mail": "Email step",
+        "task": "Task step",
+        "add": "Add step",
+        "close": "Remove step",
+        "person": "Owner",
+        "people": "Enrolled contacts",
+        "edit": "Edit sequence"
+      }
+    },
+    "calling": {
+      "routes": [
+        "calls"
+      ],
+      "icons": {
+        "phone": "Power dialer and start calling",
+        "parallel-dialer": "Parallel mode and parallel lines",
+        "call-queue": "Queue heading",
+        "call-script": "Call script tab and guide",
+        "call-outgoing": "Attempts metric",
+        "call-ringing": "Ringing/connecting phase and line status",
+        "call-connected": "Connected phase, outcome and metric",
+        "call-end": "End call and finished phase",
+        "call-no-answer": "No-answer disposition and history",
+        "voicemail": "Voicemail disposition and history",
+        "call-busy": "Busy line and history",
+        "call-failed": "Failed line and history",
+        "call-canceled": "Canceled line and history",
+        "call-not-interested": "Not interested disposition",
+        "call-dnc": "DNC exclusion and disposition",
+        "microphone": "Unmuted microphone",
+        "microphone-off": "Muted microphone",
+        "headphones": "Operator audio environment",
+        "dialpad": "Open dialpad",
+        "call-wrap-up": "Wrap-up heading and disposition block",
+        "play": "Continue paused session",
+        "pause": "Paused phase and Save & pause",
+        "stop": "Stop session",
+        "note": "Call notes",
+        "history": "Activity and call history",
+        "clock": "Duration metric",
+        "calendar-check": "Meeting booked outcome",
+        "filter": "History outcome filter",
+        "search": "Queue/history search",
+        "settings": "Session preferences",
+        "person": "Selected contact heading"
+      }
+    },
+    "planning": {
+      "routes": [
+        "tasks",
+        "calendar",
+        "deals"
+      ],
+      "icons": {
+        "task": "Task page, To-do tab and task events",
+        "task-complete": "Completed task group and tab",
+        "overdue": "Overdue task group",
+        "calendar": "Upcoming group, calendar page and events",
+        "calendar-check": "Confirmed meeting",
+        "focus": "Focus calendar type",
+        "clock": "Visible hours and event time",
+        "globe": "Timezone",
+        "deal": "Opportunity page and cards",
+        "board": "Pipeline board view",
+        "list": "Pipeline list view",
+        "add": "Create task/event/deal",
+        "play": "Planned state",
+        "edit": "Edit forms",
+        "delete": "Delete actions"
+      }
+    },
+    "analytics": {
+      "routes": [
+        "analytics"
+      ],
+      "icons": {
+        "analytics": "Page identity",
+        "deal": "Open pipeline and Pipeline by stage",
+        "people": "People metric and Contact stages",
+        "task-complete": "Tasks completed",
+        "check": "Won revenue",
+        "phone": "Calling activity",
+        "call-outgoing": "Attempts",
+        "call-connected": "Connected",
+        "calendar-check": "Meetings booked",
+        "clock": "Total duration"
+      }
+    },
+    "settings": {
+      "routes": [
+        "settings"
+      ],
+      "icons": {
+        "company": "Workspace section and Workspace details",
+        "globe": "Regional preferences",
+        "appearance": "Appearance section and Accent color",
+        "grid": "Table density",
+        "play": "Reduced motion",
+        "phone": "Calling section",
+        "settings": "Session defaults",
+        "call-script": "Call script card",
+        "calendar": "Calendar section and defaults",
+        "clock": "Visible hours",
+        "link": "Integrations heading",
+        "database": "Data & backup and Workspace data",
+        "storage": "Storage usage",
+        "backup": "Export workspace",
+        "restore": "Restore workspace",
+        "upload": "Import people",
+        "download": "Export people",
+        "calendar-check": "Export calendar",
+        "delete": "Clear workspace",
+        "shield": "Connection security note",
+        "theme-light": "Light theme",
+        "theme-dark": "Dark theme",
+        "theme-system": "System theme"
+      }
+    },
+    "shared": {
+      "routes": [
+        "all"
+      ],
+      "icons": {
+        "check": "Success notice and selected menu option",
+        "close": "Dialogs and popovers",
+        "more": "Overflow actions",
+        "note": "Document-backed notes",
+        "copy": "Copy actions",
+        "link": "Linked resource",
+        "add": "Create action",
+        "edit": "Edit action",
+        "external-link": "External resource",
+        "download": "Download file",
+        "upload": "Upload file",
+        "arrow-right": "Save & next",
+        "filter": "Filtering",
+        "sort": "Sorting",
+        "view-options": "View configuration"
+      }
+    }
+  },
+  "icons": {
+    "home": {
+      "kind": "exact",
+      "sourceIds": [
+        "fe372ae00fae"
+      ],
+      "geometryFingerprint": "d259b79f2392ca60e3d811051471e6cbc161a3c41548b005c6affe909231fe26",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Home navigation"
+        }
+      ]
+    },
+    "people": {
+      "kind": "exact",
+      "sourceIds": [
+        "9672239d017b"
+      ],
+      "geometryFingerprint": "4f6ff96079fbad3322e75d9c6c0d5b8a07ddb35cff6cdcf3213749658fe3a8a4",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "People navigation"
+        },
+        {
+          "area": "home",
+          "routes": [
+            "home"
+          ],
+          "slot": "People metric and People to connect with"
+        },
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "People page and record type"
+        },
+        {
+          "area": "sequences",
+          "routes": [
+            "sequences"
+          ],
+          "slot": "Enrolled contacts"
+        },
+        {
+          "area": "analytics",
+          "routes": [
+            "analytics"
+          ],
+          "slot": "People metric and Contact stages"
+        }
+      ]
+    },
+    "person": {
+      "kind": "exact",
+      "sourceIds": [
+        "17ef76062601"
+      ],
+      "geometryFingerprint": "60961dd70cd6470fd3b22d94c228b40910fa6a5c916038fd90bd3ff97c8a3449",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Name and Owner properties"
+        },
+        {
+          "area": "contact",
+          "routes": [
+            "people"
+          ],
+          "slot": "Contact details heading"
+        },
+        {
+          "area": "sequences",
+          "routes": [
+            "sequences"
+          ],
+          "slot": "Owner"
+        },
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Selected contact heading"
+        }
+      ]
+    },
+    "company": {
+      "kind": "exact",
+      "sourceIds": [
+        "df83f65b8036"
+      ],
+      "geometryFingerprint": "b0df1b7685a5b1c56f40f6c0dead17654f2c16b8c327c7b68038a37ab5a0d3cd",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Companies navigation"
+        },
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Company page and property"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Workspace section and Workspace details"
+        }
+      ]
+    },
+    "list": {
+      "kind": "exact",
+      "sourceIds": [
+        "1983d11c087c"
+      ],
+      "geometryFingerprint": "0a6dad5d1fa5a3d4dc612907c66752d2b8dfc45f4ed85c4544362885e07c257d",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Lists navigation and saved lists"
+        },
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Lists page and repeated list rows"
+        },
+        {
+          "area": "contact",
+          "routes": [
+            "people"
+          ],
+          "slot": "Lists heading"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Pipeline list view"
+        }
+      ]
+    },
+    "sequence": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "682da3e911d9065bfbcbce9cd4036d3a9f46d8c6ba272c04ed64605586e38f86",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Engage group and Sequences navigation"
+        },
+        {
+          "area": "sequences",
+          "routes": [
+            "sequences"
+          ],
+          "slot": "Page identity and sequence rows"
+        }
+      ]
+    },
+    "task": {
+      "kind": "exact",
+      "sourceIds": [
+        "b50f26b81dc6"
+      ],
+      "geometryFingerprint": "17f48456b0edc8046baf0282f2e964ef36d2cde4b65ea829af618ccc399305bc",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Tasks navigation"
+        },
+        {
+          "area": "home",
+          "routes": [
+            "home"
+          ],
+          "slot": "Open tasks metric and Tasks to follow up"
+        },
+        {
+          "area": "contact",
+          "routes": [
+            "people"
+          ],
+          "slot": "Tasks tab"
+        },
+        {
+          "area": "sequences",
+          "routes": [
+            "sequences"
+          ],
+          "slot": "Task step"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Task page, To-do tab and task events"
+        }
+      ]
+    },
+    "calendar": {
+      "kind": "exact",
+      "sourceIds": [
+        "9ce0f02fa44c"
+      ],
+      "geometryFingerprint": "adffd33f5a012e35496a759c6078455a14074a92a496af257ccb043b24dc8eb8",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Calendar and Upcoming work"
+        },
+        {
+          "area": "home",
+          "routes": [
+            "home"
+          ],
+          "slot": "On your calendar"
+        },
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Created date"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Upcoming group, calendar page and events"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Calendar section and defaults"
+        }
+      ]
+    },
+    "deal": {
+      "kind": "exact",
+      "sourceIds": [
+        "bc20d592242b"
+      ],
+      "geometryFingerprint": "03649c22476cb8ca94313911acfd79d878ac5e4dfb9adb666e7ab68735597a1a",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Win deals group and Deals navigation"
+        },
+        {
+          "area": "home",
+          "routes": [
+            "home"
+          ],
+          "slot": "Open pipeline metric and Active opportunities"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Opportunity page and cards"
+        },
+        {
+          "area": "analytics",
+          "routes": [
+            "analytics"
+          ],
+          "slot": "Open pipeline and Pipeline by stage"
+        }
+      ]
+    },
+    "analytics": {
+      "kind": "exact",
+      "sourceIds": [
+        "6f63d407ab0f"
+      ],
+      "geometryFingerprint": "b2340a27ff1dc09027d50f31ad6a2181da900c3e84c7c2f4a9b6736a44874cb1",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Analytics navigation"
+        },
+        {
+          "area": "analytics",
+          "routes": [
+            "analytics"
+          ],
+          "slot": "Page identity"
+        }
+      ]
+    },
+    "settings": {
+      "kind": "exact",
+      "sourceIds": [
+        "3ba416e455a3"
+      ],
+      "geometryFingerprint": "532d2df56e54379abc4920e23e86fe1afb74ee92a680b200c16101030cd18f52",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Settings navigation"
+        },
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Session preferences"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Session defaults"
+        }
+      ]
+    },
+    "note": {
+      "kind": "exact",
+      "sourceIds": [
+        "bd33b7f47def"
+      ],
+      "geometryFingerprint": "35a9d4b6b698f795ff5b9512f952048a4cbb515eedf4a99b9b045a3883dcd031",
+      "placements": [
+        {
+          "area": "contact",
+          "routes": [
+            "people"
+          ],
+          "slot": "Notes heading and editor"
+        },
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Call notes"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Document-backed notes"
+        }
+      ]
+    },
+    "mail": {
+      "kind": "exact",
+      "sourceIds": [
+        "47f4f6dda695"
+      ],
+      "geometryFingerprint": "b2c9f111bf1d7ff5a013592c0308975c061247159b5df2d237c6e6d1f1b42a56",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Email property"
+        },
+        {
+          "area": "sequences",
+          "routes": [
+            "sequences"
+          ],
+          "slot": "Email step"
+        }
+      ]
+    },
+    "history": {
+      "kind": "exact",
+      "sourceIds": [
+        "6daf651bcea8"
+      ],
+      "geometryFingerprint": "9fe9edfeb4b50342d6ebd1520d62132dac30352aa020605784afe796146b336d",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Last interaction"
+        },
+        {
+          "area": "contact",
+          "routes": [
+            "people"
+          ],
+          "slot": "Activity tab and timeline"
+        },
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Activity and call history"
+        }
+      ]
+    },
+    "search": {
+      "kind": "exact",
+      "sourceIds": [
+        "a3ea70c29d72"
+      ],
+      "geometryFingerprint": "402d665c14b4dcde196717dbe9682becfc9baff4c9ad1b342942f876dc8eb755",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Global search and Prospect group"
+        },
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Record search"
+        },
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Queue/history search"
+        }
+      ]
+    },
+    "add": {
+      "kind": "exact",
+      "sourceIds": [
+        "1f4cd44aeab6"
+      ],
+      "geometryFingerprint": "b4b8399c4e8f2d362b0499adbde0358b0eaa450fa67ab5fb8178d6ef2e2cb678",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Create menu"
+        },
+        {
+          "area": "home",
+          "routes": [
+            "home"
+          ],
+          "slot": "Create task"
+        },
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Add records"
+        },
+        {
+          "area": "contact",
+          "routes": [
+            "people"
+          ],
+          "slot": "Add note or task"
+        },
+        {
+          "area": "sequences",
+          "routes": [
+            "sequences"
+          ],
+          "slot": "Add step"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Create task/event/deal"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Create action"
+        }
+      ]
+    },
+    "close": {
+      "kind": "exact",
+      "sourceIds": [
+        "0947a4bcaab9"
+      ],
+      "geometryFingerprint": "8b097af90fab4439274aa9f0f4de8746a262acaa9acb71e881914bf712372129",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Dismiss controls"
+        },
+        {
+          "area": "sequences",
+          "routes": [
+            "sequences"
+          ],
+          "slot": "Remove step"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Dialogs and popovers"
+        }
+      ]
+    },
+    "check": {
+      "kind": "exact",
+      "sourceIds": [
+        "f5ab948cb698"
+      ],
+      "geometryFingerprint": "8fbae9d9f33fbedd920db84902df1bb62c19dccbf998ff8f78b02c6a7409dab5",
+      "placements": [
+        {
+          "area": "analytics",
+          "routes": [
+            "analytics"
+          ],
+          "slot": "Won revenue"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Success notice and selected menu option"
+        }
+      ]
+    },
+    "more": {
+      "kind": "exact",
+      "sourceIds": [
+        "0e96378743a0"
+      ],
+      "geometryFingerprint": "13cb4df7bc5bdb0194e7a1d5c6fe99097a96080c7393a0d6e3718afd1ca2078f",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Overflow menus"
+        },
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Record menus"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Overflow actions"
+        }
+      ]
+    },
+    "edit": {
+      "kind": "exact",
+      "sourceIds": [
+        "8e782d175854"
+      ],
+      "geometryFingerprint": "77b78e7baa6616a7f144ef7dfce480afc0b9bbc096bf9551230fde9a3a62ce5a",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Edit record"
+        },
+        {
+          "area": "contact",
+          "routes": [
+            "people"
+          ],
+          "slot": "Edit contact"
+        },
+        {
+          "area": "sequences",
+          "routes": [
+            "sequences"
+          ],
+          "slot": "Edit sequence"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Edit forms"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Edit action"
+        }
+      ]
+    },
+    "copy": {
+      "kind": "exact",
+      "sourceIds": [
+        "74ca73bfcc86"
+      ],
+      "geometryFingerprint": "0353a3cc2dd84b80b76cecc879553613be87be51fc4c53e2a8b5eee090bfeae5",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Copy email and phone"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Copy actions"
+        }
+      ]
+    },
+    "delete": {
+      "kind": "exact",
+      "sourceIds": [
+        "80b14a4bf7d2"
+      ],
+      "geometryFingerprint": "530e4d50ca49e7b3255cba3941185511d8e80d05fb884ce00cc23803e17e1751",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Delete record"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Delete actions"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Clear workspace"
+        }
+      ]
+    },
+    "download": {
+      "kind": "exact",
+      "sourceIds": [
+        "ea1baa852f61"
+      ],
+      "geometryFingerprint": "77cc273b53857f160671a11a9dcc64f13c0cc94d2bf9339834941cb5d9c9e86b",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Export records"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Export people"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Download file"
+        }
+      ]
+    },
+    "upload": {
+      "kind": "exact",
+      "sourceIds": [
+        "87781b2a4271"
+      ],
+      "geometryFingerprint": "8a4c899e271de9b9855c6de49bfb94046de6eb5c8b3dec30a193e6283556ffaf",
+      "placements": [
+        {
+          "area": "home",
+          "routes": [
+            "home"
+          ],
+          "slot": "Import people"
+        },
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Import records"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Import people"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Upload file"
+        }
+      ]
+    },
+    "external-link": {
+      "kind": "exact",
+      "sourceIds": [
+        "b32a4295f19a"
+      ],
+      "geometryFingerprint": "6a0bb639f270ea39bdf23589f9b1b07431400ed2c3a512808c10232e98da8400",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Open website or profile"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "External resource"
+        }
+      ]
+    },
+    "link": {
+      "kind": "exact",
+      "sourceIds": [
+        "e8edcb02aeba"
+      ],
+      "geometryFingerprint": "91037e224f73cf4063628de069f6ad6d926f5f9bebed8636e023919d4b8a34d7",
+      "placements": [
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Integrations heading"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Linked resource"
+        }
+      ]
+    },
+    "filter": {
+      "kind": "exact",
+      "sourceIds": [
+        "2382860470a9"
+      ],
+      "geometryFingerprint": "e159c8da5dab1aafcdce04f59814f7456602a29316db22a7e2b59d40738efd2f",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Record filters"
+        },
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "History outcome filter"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Filtering"
+        }
+      ]
+    },
+    "sort": {
+      "kind": "exact",
+      "sourceIds": [
+        "9306119bc75b"
+      ],
+      "geometryFingerprint": "bbd13976c06b0bbbd7b62d41b45c4d15fe221c3bed329cee7094493b9748a493",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Ordering"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Sorting"
+        }
+      ]
+    },
+    "view-options": {
+      "kind": "exact",
+      "sourceIds": [
+        "40c0cec835f2"
+      ],
+      "geometryFingerprint": "31d96d3e048a120a748e845bc6f3e12a1b05cf41b758ce1735b823a9d27f95a6",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Display properties"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "View configuration"
+        }
+      ]
+    },
+    "board": {
+      "kind": "exact",
+      "sourceIds": [
+        "8ac39b79707a"
+      ],
+      "geometryFingerprint": "12497b37b01a1eff7f18de4c65d1fe53e1422598d17cade326af4f537d43bbb1",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Board switch"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Pipeline board view"
+        }
+      ]
+    },
+    "grid": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "73c59a01c8471c650651c11f7cc3d975fefbdf5ec5d7b7b77327c46da4345397",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Tools and planning"
+        },
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Default view"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Table density"
+        }
+      ]
+    },
+    "sidebar": {
+      "kind": "derived",
+      "sourceIds": [
+        "0c11cbb761e5"
+      ],
+      "geometryFingerprint": "69ada4ef32e1b97b56d3117cffc3d6e0177d54b2222578f596063ddba1d633e7",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Navigation toggle"
+        }
+      ]
+    },
+    "chevron-down": {
+      "kind": "exact",
+      "sourceIds": [
+        "b7a4b7e209b6"
+      ],
+      "geometryFingerprint": "1c8dbe74d6bb7fb235b2c3c76b69a200152f0b46728b6c46c3addac42f2fff9b",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Collapsible navigation groups"
+        }
+      ]
+    },
+    "chevron-up": {
+      "kind": "derived",
+      "sourceIds": [
+        "b7a4b7e209b6"
+      ],
+      "geometryFingerprint": "f21a45f6b0530f40958ce7ae55867593ae87d1ecf807eccfb77e020c58bfae98",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Expanded controls"
+        }
+      ]
+    },
+    "chevron-left": {
+      "kind": "exact",
+      "sourceIds": [
+        "309bcdadc720"
+      ],
+      "geometryFingerprint": "c6cff4b74c2f45afdd45d04d411cd8c8f26148d3fdd0e4d0ee0327e7a141edde",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Previous controls"
+        }
+      ]
+    },
+    "chevron-right": {
+      "kind": "exact",
+      "sourceIds": [
+        "4bfb0b85142a"
+      ],
+      "geometryFingerprint": "a46eb0e487c76cbc77635e66fc82dc7860514e2556d1343be545e4af7098aaad",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Next controls"
+        }
+      ]
+    },
+    "arrow-right": {
+      "kind": "derived",
+      "sourceIds": [
+        "87781b2a4271"
+      ],
+      "geometryFingerprint": "b7391b8c4bd50e4b6ebba1aa1a5bbd938b0bdd2bcb9edf5596fa05677fc01b2d",
+      "placements": [
+        {
+          "area": "home",
+          "routes": [
+            "home"
+          ],
+          "slot": "Continue actions"
+        },
+        {
+          "area": "shared",
+          "routes": [
+            "all"
+          ],
+          "slot": "Save & next"
+        }
+      ]
+    },
+    "sort-direction": {
+      "kind": "exact",
+      "sourceIds": [
+        "5e7ba40b8140"
+      ],
+      "geometryFingerprint": "0b265adea0374d0abd591eac95316eeb818467714511f7da88ba753f8cd7c2d9",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Sort direction"
+        }
+      ]
+    },
+    "clock": {
+      "kind": "exact",
+      "sourceIds": [
+        "5b9685aaae40"
+      ],
+      "geometryFingerprint": "3e2f06099bcc4f8c60ccfb2da5f923def768be63c44ef1fdba53a950b3efae9b",
+      "placements": [
+        {
+          "area": "contact",
+          "routes": [
+            "people"
+          ],
+          "slot": "Interaction time"
+        },
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Duration metric"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Visible hours and event time"
+        },
+        {
+          "area": "analytics",
+          "routes": [
+            "analytics"
+          ],
+          "slot": "Total duration"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Visible hours"
+        }
+      ]
+    },
+    "globe": {
+      "kind": "exact",
+      "sourceIds": [
+        "3de3c936cf51"
+      ],
+      "geometryFingerprint": "203db65c6a5792b164144f9690554fe07030f1db874addc5c4d9f32c05e57731",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Company website"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Timezone"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Regional preferences"
+        }
+      ]
+    },
+    "location": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "9b196a8c36a7b72cb59c976e94b8f714df5945d53cbbc143ac136c1f51e45358",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Geographic location"
+        }
+      ]
+    },
+    "label": {
+      "kind": "exact",
+      "sourceIds": [
+        "cdf4a1f374a8"
+      ],
+      "geometryFingerprint": "a34f9737840a4d3af8c90f8e634a1ca41c02a6982852e3ed7dfb01e3a8e80ba9",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Job title and stage properties"
+        },
+        {
+          "area": "contact",
+          "routes": [
+            "people"
+          ],
+          "slot": "Contact stage"
+        }
+      ]
+    },
+    "favorite": {
+      "kind": "exact",
+      "sourceIds": [
+        "72447fde1c3c"
+      ],
+      "geometryFingerprint": "fe66f3b6ac40b4ad54f1a4c704ef2c471e9db4d726ec491a44adf76641331844",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Saved contact"
+        },
+        {
+          "area": "contact",
+          "routes": [
+            "people"
+          ],
+          "slot": "Save contact"
+        }
+      ]
+    },
+    "image": {
+      "kind": "exact",
+      "sourceIds": [
+        "309ddc6e5033"
+      ],
+      "geometryFingerprint": "c72ab82957dcc44b1d3b8cdfcb67537eeed1d4de02bbfaaf9620ceb0dbcefea5",
+      "placements": [
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Profile photo"
+        }
+      ]
+    },
+    "appearance": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "1665f690082c3388e768ce310c6a4b9e8b95767b97df757cda7aa16b9e95e616",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Theme shortcut"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Appearance section and Accent color"
+        }
+      ]
+    },
+    "database": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "8183392044feab3a408e5de315a86c7181e37599ee23106e80b3fafe63fc0660",
+      "placements": [
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Data & backup and Workspace data"
+        }
+      ]
+    },
+    "shield": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "9608f43ca6f6388024c8a4d43c915dacaf02491ba4adada29bd4f37975e0fa4d",
+      "placements": [
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Connection security note"
+        }
+      ]
+    },
+    "storage": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "357d5040ac3eb1a52b255a624bcf8c66742a4469f60f3518c81b2a778ebd02ee",
+      "placements": [
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Storage usage"
+        }
+      ]
+    },
+    "phone": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "4e14aed821535921c75fbe80c4cd64064566e6ee581f9e95f16ec7a7f94e5096",
+      "placements": [
+        {
+          "area": "shell",
+          "routes": [
+            "all"
+          ],
+          "slot": "Open dialer and Calls navigation"
+        },
+        {
+          "area": "home",
+          "routes": [
+            "home"
+          ],
+          "slot": "Calls today metric"
+        },
+        {
+          "area": "records",
+          "routes": [
+            "people",
+            "companies",
+            "lists"
+          ],
+          "slot": "Phone property and call action"
+        },
+        {
+          "area": "contact",
+          "routes": [
+            "people"
+          ],
+          "slot": "Call action"
+        },
+        {
+          "area": "sequences",
+          "routes": [
+            "sequences"
+          ],
+          "slot": "Call step"
+        },
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Power dialer and start calling"
+        },
+        {
+          "area": "analytics",
+          "routes": [
+            "analytics"
+          ],
+          "slot": "Calling activity"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Calling section"
+        }
+      ]
+    },
+    "parallel-dialer": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "9904fa4fc35af4037cac8895413593305b4f272f105067917a49debf2890dbd1",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Parallel mode and parallel lines"
+        }
+      ]
+    },
+    "call-queue": {
+      "kind": "derived",
+      "sourceIds": [
+        "1983d11c087c"
+      ],
+      "geometryFingerprint": "0bec970bdca7d15cef0bd0eb66001993f5b401bf86013a1167fd73d4b1343514",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Queue heading"
+        }
+      ]
+    },
+    "call-script": {
+      "kind": "derived",
+      "sourceIds": [
+        "bd33b7f47def"
+      ],
+      "geometryFingerprint": "131e756b13c92996a2a83bdb94ea1c45034c14784ef6c0afceaf6ca11360a102",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Call script tab and guide"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Call script card"
+        }
+      ]
+    },
+    "call-outgoing": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "39947a79979b75f317f8a0f63588754b52f97f9cc39041c55bd0412dd6eb73e4",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Attempts metric"
+        },
+        {
+          "area": "analytics",
+          "routes": [
+            "analytics"
+          ],
+          "slot": "Attempts"
+        }
+      ]
+    },
+    "call-ringing": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "be773076022654eb05e7647f74c1555beb04afca4c694ec1527be2127df311b9",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Ringing/connecting phase and line status"
+        }
+      ]
+    },
+    "call-connected": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "fa6ed2970c0df4dce3a34754e4a9d3554810f7dee50b4cc1aecb0ebb4dc7e794",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Connected phase, outcome and metric"
+        },
+        {
+          "area": "analytics",
+          "routes": [
+            "analytics"
+          ],
+          "slot": "Connected"
+        }
+      ]
+    },
+    "call-end": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "330a7c0812de299836ff7447ecc9a25708b561d756b78bae5dc392f7fc894d83",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "End call and finished phase"
+        }
+      ]
+    },
+    "call-no-answer": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "dc2fe989d5c7b935577a17ab684447bf7c474e2d4f1c80f9953605f425f59dc8",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "No-answer disposition and history"
+        }
+      ]
+    },
+    "voicemail": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "2fa128b8565f18f7a992cc7e57d71230b63b7d4fdf8285f85b1daefeaf7409f3",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Voicemail disposition and history"
+        }
+      ]
+    },
+    "call-busy": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "9006464ec56355e82a351bfef74f574b0cf445212f91922a56544ba770bc2d93",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Busy line and history"
+        }
+      ]
+    },
+    "call-failed": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "9d4ef05cff7ff5466d35e0c84b4c6cea8eef8b21d2ebfc113f368f04239e9933",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Failed line and history"
+        }
+      ]
+    },
+    "call-canceled": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "e80f5fc9c7b77fd8b2c62cc54ef833f99e482f3ed9c446570c10a1074a20cd17",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Canceled line and history"
+        }
+      ]
+    },
+    "call-not-interested": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "813d1de7bee960f131e9cbb41bc3d43d097096ed817fee6a9656dbe98ffdc34f",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Not interested disposition"
+        }
+      ]
+    },
+    "call-dnc": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "bd930afacb4f370828cfcba8f7cb31b9b4f1cedaad7aa25ba87761f33139dbc1",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "DNC exclusion and disposition"
+        }
+      ]
+    },
+    "microphone": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "184f9cc8520e18ed148565b7b8cd0673eff5706c5e6a872732a664e5eff8225a",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Unmuted microphone"
+        }
+      ]
+    },
+    "microphone-off": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "0b0b33a669a25f87e0a29b3c55b48c6a796c5ec5ac177fbf5acab89b7d4df805",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Muted microphone"
+        }
+      ]
+    },
+    "headphones": {
+      "kind": "exact",
+      "sourceIds": [
+        "d14164a2d979"
+      ],
+      "geometryFingerprint": "3a8406faae3c1fea635592aa118534222a6d407a7aaccf05bbde6d5d7316b210",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Operator audio environment"
+        }
+      ]
+    },
+    "dialpad": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "cb2f7889c91c0dd1069f59c607651044352143ac5b48fbbbc4d8969b83f542c5",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Open dialpad"
+        }
+      ]
+    },
+    "call-wrap-up": {
+      "kind": "derived",
+      "sourceIds": [
+        "bd33b7f47def"
+      ],
+      "geometryFingerprint": "f1535037266fc31ff381a42314ac2149ba8ad80a6e248758328ecdf1ebf83912",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Wrap-up heading and disposition block"
+        }
+      ]
+    },
+    "theme-light": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "3318ec639e7889419ae33fe96ed43685b19eb20d5bc330e5cf16ab77dba68816",
+      "placements": [
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Light theme"
+        }
+      ]
+    },
+    "theme-dark": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "304119356c59059ce05ecbe37a7f75ed8818d4a0e8f1f4f36d5d99edbb8e41c2",
+      "placements": [
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Dark theme"
+        }
+      ]
+    },
+    "theme-system": {
+      "kind": "exact",
+      "sourceIds": [
+        "aeaf5bbf8f59"
+      ],
+      "geometryFingerprint": "e1b53b2b21819702488a33b03cf7feb1f0c238e213250644d4d01a0c42d1faaf",
+      "placements": [
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "System theme"
+        }
+      ]
+    },
+    "play": {
+      "kind": "exact",
+      "sourceIds": [
+        "55d2bbf48d9e"
+      ],
+      "geometryFingerprint": "e40d88e595ee4b9525c6f050975c9ea33a9b1ddef43f887152a0e11290e2e51c",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Continue paused session"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Planned state"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Reduced motion"
+        }
+      ]
+    },
+    "pause": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "8194c781ba595c1a32315c166566d50cb463af03e70773740f012a87f6391780",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Paused phase and Save & pause"
+        }
+      ]
+    },
+    "stop": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "d408bf97a77712d247578c04a6b22891134b7035e4843f28e89f6e3049db0884",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Stop session"
+        }
+      ]
+    },
+    "calendar-check": {
+      "kind": "derived",
+      "sourceIds": [
+        "9ce0f02fa44c"
+      ],
+      "geometryFingerprint": "96a29ae60bd78a807e30153e191c81395c44015c0ba9afd02209fae46f8a6068",
+      "placements": [
+        {
+          "area": "calling",
+          "routes": [
+            "calls"
+          ],
+          "slot": "Meeting booked outcome"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Confirmed meeting"
+        },
+        {
+          "area": "analytics",
+          "routes": [
+            "analytics"
+          ],
+          "slot": "Meetings booked"
+        },
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Export calendar"
+        }
+      ]
+    },
+    "focus": {
+      "kind": "exact",
+      "sourceIds": [
+        "b7e06b5e89a8"
+      ],
+      "geometryFingerprint": "63238e77caa2c9b0890f2a1a79ba0bf24696d8ea8fb81154ceecee9f331bd270",
+      "placements": [
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Focus calendar type"
+        }
+      ]
+    },
+    "task-complete": {
+      "kind": "exact",
+      "sourceIds": [
+        "ab8abe76d2dc"
+      ],
+      "geometryFingerprint": "0f59812027ac912fde1ebace1e53d21fa14ab1f604cd74a1326dbe83ca78f4b9",
+      "placements": [
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Completed task group and tab"
+        },
+        {
+          "area": "analytics",
+          "routes": [
+            "analytics"
+          ],
+          "slot": "Tasks completed"
+        }
+      ]
+    },
+    "overdue": {
+      "kind": "custom",
+      "sourceIds": [],
+      "geometryFingerprint": "151f4b77d288b9897d2623c7cdcd5d4fd0d355e11343e345db0231ffe0f0f0e9",
+      "placements": [
+        {
+          "area": "home",
+          "routes": [
+            "home"
+          ],
+          "slot": "Overdue dates"
+        },
+        {
+          "area": "planning",
+          "routes": [
+            "tasks",
+            "calendar",
+            "deals"
+          ],
+          "slot": "Overdue task group"
+        }
+      ]
+    },
+    "backup": {
+      "kind": "derived",
+      "sourceIds": [],
+      "geometryFingerprint": "c34d2d71915203f6f838fb8cfcc44609d071956c85669106b27e0002f57dea69",
+      "placements": [
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Export workspace"
+        }
+      ]
+    },
+    "restore": {
+      "kind": "derived",
+      "sourceIds": [],
+      "geometryFingerprint": "51249f5c8c39d5fecd93451433fbb23b44552db4927176998c01d37c28a792ec",
+      "placements": [
+        {
+          "area": "settings",
+          "routes": [
+            "settings"
+          ],
+          "slot": "Restore workspace"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="trend"><path d="m4 17 5.5-5.5q.5-.5 1 0l2.5 2.5q.5.5 1-.1L20 7"/></g>
+  <g data-part="head"><path d="M15 7h5v5"/></g>
+</svg>

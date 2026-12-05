@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g data-part="outline"><path d="M9.25 5.4Q16 3.4 21.25 12q-1.75 3.5-4.75 5.25M6 7.5Q4 9 2.75 12q3.5 7 9.25 7 1.5 0 2.75-.4"/></g>
+  <g data-part="iris"><path d="M12 8.75A3.25 3.25 0 0 1 15.25 12M12 15.25A3.25 3.25 0 0 1 8.75 12"/></g>
+  <g data-part="slash"><path d="m3.5 3.5 17 17"/></g>
+</svg>

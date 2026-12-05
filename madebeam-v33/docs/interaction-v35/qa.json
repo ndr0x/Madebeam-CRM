@@ -1,0 +1,11 @@
+{
+ "meta":{"version":"3.5","milestone":"gallery review; production rollout excluded"},
+ "globalChecks":["all 19 families present","no CRM bootstrap or persistent gallery state","gallery and assets authenticated","CSP blocks connect/form submission","original styles and private architecture preserved"],
+ "sectionChecks":["state laboratories are inert","live examples keyboard-operable","source/adaptation labels present"],
+ "componentChecks":["disabled options skipped","typeahead and Enter select","nested Escape preserves parent","menu leaf closes menu chain","modal focus trapped and restored","Cancel first in destructive dialog","exact bulk IDs","explicit note save","drag/menu share guarded move handler","invalid dates rejected","DST gap rejected","DST overlap requires occurrence"],
+ "responsiveChecks":["no page-level horizontal overflow","popover stays inside usable viewport","long drawer body scrolls without compressing tabs","dialog footer reachable","Kanban overflow stays inside its frame"],
+ "motionChecks":["reduced-motion removes animation and transition","no decorative entrance choreography"],
+ "assetChecks":["no Attio-hosted assets","icons local and 16px","ABC Diatype uses private existing font route"],
+ "bannedPatternChecks":["no network/storage APIs in gallery","no optimistic commercial success","no unscoped application overrides","no framework dependency"],
+ "acceptanceCriteria":["npm run check passes","browser scenarios documented","desktop and narrow screenshots inspected","gallery available for user review","no production integration claimed"]
+}
